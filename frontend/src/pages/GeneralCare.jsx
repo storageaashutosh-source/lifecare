@@ -17,12 +17,15 @@ export default function GeneralCare() {
   const { language } = useApp()
   const [completed, setCompleted] = useState([])
   const [balance, setBalance] = useState(0)
+  const [history, setHistory] = useState([])
+  const [level, setLevel] = useState('Newcomer')
+  const [badges, setBadges] = useState([])
   const [notice, setNotice] = useState('')
   const [busy, setBusy] = useState('')
 
   const L = (en, ne) => language === 'ne' ? ne : en
   useEffect(() => {
-    api.rewards().then((data) => { setBalance(data.balance); setCompleted(data.completed || []) }).catch(() => {})
+    api.rewards().then((data) => { setBalance(data.balance); setCompleted(data.completed || []); setHistory(data.history || []); setLevel(data.level?.name || 'Newcomer'); setBadges(data.badges || []) }).catch(() => {})
   }, [])
 
   const complete = async (id) => {
@@ -32,6 +35,9 @@ export default function GeneralCare() {
     try {
       const result = await api.earnReward(id)
       setBalance(result.balance)
+      setHistory(result.history || [])
+      setLevel(result.level?.name || 'Newcomer')
+      setBadges(result.badges || [])
       setCompleted((items) => [...items, id])
       setNotice(result.awarded ? L(`Nice work! +${result.awarded} points added to your rewards.`, `राम्रो काम! तपाईंको पुरस्कारमा ${result.awarded} अंक थपियो।`) : L('This topic is already in your learning history.', 'यो विषय तपाईंको सिकाइ इतिहासमा पहिले नै छ।'))
     } catch (error) {
@@ -75,6 +81,20 @@ export default function GeneralCare() {
           </Card>
         )})}
       </div>
+      <Card className="mt-8 p-6">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 className="font-bold text-slate-900">{L('Your achievements', 'तपाईंका उपलब्धिहरू')}</h2>
+            <p className="mt-1 text-sm text-slate-500">{L('Progress is saved to your account.', 'प्रगति तपाईंको खातामा सुरक्षित हुन्छ।')}</p>
+          </div>
+          <span className="pill bg-emerald-50 text-emerald-800">{level}</span>
+        </div>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {badges.length ? badges.map((badge) => <span key={badge.id} className="pill bg-amber-50 text-amber-800">🏅 {badge.name}</span>) : <span className="text-sm text-slate-500">{L('Complete a topic to unlock your first badge.', 'पहिलो ब्याज पाउन एउटा विषय पूरा गर्नुहोस्।')}</span>}
+        </div>
+        <h3 className="mt-5 text-sm font-bold text-slate-800">{L('Recent points history', 'हालैको अंक इतिहास')}</h3>
+        {history.length ? <div className="mt-2 divide-y divide-slate-100">{history.slice(0, 8).map((event) => <div key={event.action_key} className="flex items-center justify-between gap-3 py-2 text-sm"><span className="capitalize text-slate-600">{event.action_key}</span><span className="font-bold text-emerald-700">+{event.points}</span></div>)}</div> : <p className="mt-2 text-sm text-slate-500">{L('Your completed learning topics will appear here.', 'तपाईंले पूरा गरेका सिकाइ विषय यहाँ देखिनेछन्।')}</p>}
+      </Card>
       <div className="mt-8 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm text-amber-900"><strong>{L('A note about rewards:', 'पुरस्कारबारे जानकारी:')}</strong> {L('Points are for learning and engagement only. They are not medical advice, cannot be exchanged for healthcare, and never replace professional care.', 'अंक सिकाइ र सहभागिताका लागि मात्र हुन्। यी चिकित्सा सल्लाह होइनन्, स्वास्थ्य सेवासँग साट्न मिल्दैन र विशेषज्ञ उपचारको विकल्प होइनन्।')}</div>
       <Disclaimer className="mt-8" />
     </div>

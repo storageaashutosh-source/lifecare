@@ -71,5 +71,7 @@ export const api = {
   glossary: (lang, q = '') => request(`/api/content/glossary?language=${lang}&q=${encodeURIComponent(q)}`),
   directory: (category = '', district = '') =>
     request(`/api/content/directory?category=${category}&district=${district}`),
-  dashboard: () => request('/api/dashboard/summary'),\n  rewards: () => request('/api/rewards'),\n  earnReward: (actionKey) => request(`/api/rewards/${actionKey}`, { method: 'POST' }),
+  dashboard: () => request('/api/dashboard/summary'),
+  rewards: () => request('/api/rewards'),
+  earnReward: (actionKey) => request(`/api/rewards/${actionKey}`, { method: 'POST' }),
 }

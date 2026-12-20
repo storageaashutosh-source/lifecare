@@ -16,7 +16,8 @@ Four specialized modules adapt language, content and tools to different audience
 |---|---|---|
 | 🌱 **YouthCare** | Adolescents | Age-appropriate health education, myth-vs-fact quiz, **anonymous** Q&A (never linked to profile), consent & relationships content, help hotlines |
 | 🌿 **ElderCare** | Elderly citizens | **Voice assistant** (Web Speech API, Nepali + English), medical-term explainer, large fonts & buttons, simplified report summaries |
-| 🩺 **ConditionCare** | Chronic conditions | Medical timeline, report storage, prescription & care-plan reminders, "questions for your doctor" generator, condition education |\n| 🌿 **GeneralCare** | Everyone | Prevention, nutrition and movement, mental wellbeing, symptom navigation, vaccines and check-ups, first-aid readiness, learning rewards |
+| 🩺 **ConditionCare** | Chronic conditions | Medical timeline, report storage, prescription & care-plan reminders, "questions for your doctor" generator, condition education |
+| 🌿 **GeneralCare** | Everyone | Prevention, nutrition and movement, mental wellbeing, symptom navigation, vaccines and check-ups, first-aid readiness, learning rewards |
 
 Cross-cutting: **Learning rewards** (server-authoritative one-time points, levels, badges and history for educational topics), **AI Health Information Assistant** (RAG with citations + urgency triage), **Medical
 Document Management** (upload → extract → plain-language explanation in **Nepali & English**),
@@ -175,7 +176,8 @@ its sources; emergency routing uses **verified national helplines** (100 / 101 /
 | `POST /api/documents/sample/{id}` `GET /api/documents/samples` | Clearly-labelled demo documents |
 | `GET/POST /api/reminders` `POST /api/reminders/{id}/toggle` | Reminders |
 | `GET /api/content/topics|mythfacts|glossary|directory` | Educational content & directory |
-| `GET /api/dashboard/summary` | Personalized dashboard data |\n| `GET /api/rewards` `POST /api/rewards/{action_key}` | Personal points, badges, levels and history |
+| `GET /api/dashboard/summary` | Personalized dashboard data |
+| `GET /api/rewards` `POST /api/rewards/{action_key}` | Personal points, badges, levels and history |
 | `GET /api/health` | Status + demo-mode notice |
 
 ## Environment variables (optional)

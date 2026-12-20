@@ -35,7 +35,7 @@ export default function Auth() {
         await login(email, password)
         navigate(email.includes('@demo.lifecare') ? '/dashboard' : redirect)
       } else {
-        await signup({ email, password, full_name: fullName, language, module: 'youth' })
+        await signup({ email, password, full_name: fullName, language, module: 'general' })
         navigate('/onboarding')
       }
     } catch (err) {
@@ -66,7 +66,7 @@ export default function Auth() {
             </h2>
             <p className="mt-4 text-white/85 leading-relaxed max-w-md">
               {L(
-                'Trusted, understandable and private — for adolescents, elderly citizens and people living with chronic conditions across Nepal.',
+                'Trusted, understandable and private — for everyone across Nepal — from everyday prevention to specialist care.',
                 'भरपर्दो, बुझ्नयोग्य र निजी — नेपालभरका किशोर, वृद्ध नागरिक र दीर्घकालीन रोगीहरूका लागि।'
               )}
             </p>

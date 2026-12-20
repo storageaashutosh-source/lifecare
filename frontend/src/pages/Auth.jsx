@@ -163,6 +163,7 @@ export default function Auth() {
             </button>
           </form>
 
+          {(import.meta.env.DEV || import.meta.env.VITE_ENABLE_DEMO_ACCOUNTS === 'true') && (
           <div className="mt-6 rounded-2xl border border-slate-100 bg-slate-50 p-4">
             <div className="text-xs font-bold text-slate-600 uppercase tracking-wide">
               {t('auth.demoAccounts')}
@@ -181,6 +182,8 @@ export default function Auth() {
             </div>
             <p className="mt-2 text-xs text-slate-400">{t('auth.demoHint')}</p>
           </div>
+
+          )}
 
           <div className="mt-6 rounded-xl bg-brand-50 border border-brand-100 px-4 py-3 flex gap-2.5">
             <ShieldCheck size={16} className="text-brand-600 shrink-0 mt-0.5" />

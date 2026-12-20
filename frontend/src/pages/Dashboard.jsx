@@ -9,7 +9,7 @@ import { useApp } from '../context/AppContext'
 import { useAuth } from '../context/AuthContext'
 import { Card, Disclaimer, ModuleChip } from '../components/UI'
 
-const MODULE_PATH = { youth: '/youth', elder: '/elder', condition: '/condition' }
+const MODULE_PATH = { youth: '/youth', elder: '/elder', condition: '/condition', general: '/general' }
 
 export default function Dashboard() {
   const { t, language } = useApp()
@@ -41,10 +41,10 @@ export default function Dashboard() {
       color: 'bg-sky2-50 text-sky2-700',
     },
     {
-      to: MODULE_PATH[module],
+      to: MODULE_PATH[module] || '/general',
       icon: NotebookPen,
       title: t('dash.topics'),
-      desc: L(`Open ${module === 'youth' ? 'YouthCare' : module === 'elder' ? 'ElderCare' : 'ConditionCare'}`, `मोड्युल खोल्नुहोस्`),
+      desc: L(`Open ${module === 'youth' ? 'YouthCare' : module === 'elder' ? 'ElderCare' : module === 'condition' ? 'ConditionCare' : 'GeneralCare'}`, `मोड्युल खोल्नुहोस्`),
       color: 'bg-violet-50 text-violet-700',
     },
     {
@@ -73,7 +73,7 @@ export default function Dashboard() {
             </p>
             <div className="mt-5 flex flex-wrap items-center gap-2.5">
               <span className="pill bg-white text-brand-700">
-                {module === 'youth' ? '🌱' : module === 'elder' ? '🌿' : '🩺'} {module === 'youth' ? t('mod.youth') : module === 'elder' ? t('mod.elder') : t('mod.condition')}
+                {module === 'youth' ? '🌱' : module === 'elder' ? '🌿' : module === 'condition' ? '🩺' : '🌿'} {module === 'youth' ? t('mod.youth') : module === 'elder' ? t('mod.elder') : module === 'condition' ? t('mod.condition') : 'GeneralCare'}
               </span>
               <span className="pill bg-white/15 border border-white/20">
                 {language === 'ne' ? 'नेपाली' : 'English'}

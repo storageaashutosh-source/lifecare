@@ -33,7 +33,7 @@ export default function GeneralCare() {
       const result = await api.earnReward(id)
       setBalance(result.balance)
       setCompleted((items) => [...items, id])
-      setNotice(L('Nice work! +10 points added to your rewards.', 'राम्रो काम! तपाईंको पुरस्कारमा १० अंक थपियो।'))
+      setNotice(result.awarded ? L(`Nice work! +${result.awarded} points added to your rewards.`, `राम्रो काम! तपाईंको पुरस्कारमा ${result.awarded} अंक थपियो।`) : L('This topic is already in your learning history.', 'यो विषय तपाईंको सिकाइ इतिहासमा पहिले नै छ।'))
     } catch (error) {
       setNotice(error.message)
     } finally { setBusy('') }
@@ -54,6 +54,13 @@ export default function GeneralCare() {
         </div>
         <div className="mt-4 h-2 rounded-full bg-slate-100 overflow-hidden"><div className="h-full rounded-full bg-emerald-500 transition-all" style={{ width: `${Math.min(100, completed.length / TOPICS.length * 100)}%` }} /></div>
         <div className="mt-2 text-xs text-slate-500">{completed.length} / {TOPICS.length} {L('topics completed', 'विषय पूरा')}</div>
+        <div className="mt-4 flex flex-wrap items-center gap-2">
+          <span className="pill bg-emerald-50 text-emerald-800">{L('Level', 'स्तर')}: {completed.length >= 6 ? 'Knowledge Champion' : completed.length >= 4 ? 'Wellness Learner' : completed.length >= 2 ? 'Health Explorer' : 'Newcomer'}</span>
+          {completed.length >= 1 && <span className="pill bg-amber-50 text-amber-800">🏅 {L('First Step', 'पहिलो कदम')}</span>}
+          {completed.length >= 2 && <span className="pill bg-amber-50 text-amber-800">🏅 {L('Curious Mind', 'जिज्ञासु मन')}</span>}
+          {completed.length >= 4 && <span className="pill bg-amber-50 text-amber-800">🏅 {L('Wellness Learner', 'स्वास्थ्य विद्यार्थी')}</span>}
+          {completed.length >= 6 && <span className="pill bg-amber-50 text-amber-800">🏅 {L('Knowledge Champion', 'ज्ञान च्याम्पियन')}</span>}
+        </div>
         {notice && <p role="status" className="mt-3 text-sm font-medium text-emerald-700">{notice}</p>}
       </Card>
 

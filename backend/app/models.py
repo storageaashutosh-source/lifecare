@@ -1,7 +1,7 @@
 """LIFECARE data model. Privacy-conscious: minimal PII, permission-based caregiver access."""
 from datetime import datetime
 
-from sqlalchemy import JSON, Boolean, Column, DateTime, Float, ForeignKey, Integer, String, Text
+from sqlalchemy import JSON, Boolean, Column, DateTime, Float, ForeignKey, Integer, String, Text, UniqueConstraint
 from sqlalchemy.orm import relationship
 
 from .database import Base
@@ -87,3 +87,14 @@ class Reminder(Base):
     created_at = Column(DateTime, default=datetime.utcnow)
 
     user = relationship("User", back_populates="reminders")
+
+
+class RewardEvent(Base):
+    __tablename__ = "reward_events"
+    __table_args__ = (UniqueConstraint("user_id", "action_key", name="uq_reward_user_action"),)
+
+    id = Column(Integer, primary_key=True)
+    user_id = Column(Integer, ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
+    action_key = Column(String(80), nullable=False)
+    points = Column(Integer, nullable=False)
+    created_at = Column(DateTime, default=datetime.utcnow, nullable=False)

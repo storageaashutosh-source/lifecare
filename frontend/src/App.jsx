@@ -7,7 +7,7 @@ import Onboarding from './pages/Onboarding'
 import Dashboard from './pages/Dashboard'
 import YouthCare from './pages/YouthCare'
 import ElderCare from './pages/ElderCare'
-import ConditionCare from './pages/ConditionCare'
+import ConditionCare from './pages/ConditionCare'\nimport GeneralCare from './pages/GeneralCare'
 import Assistant from './pages/Assistant'
 import Documents from './pages/Documents'
 import Directory from './pages/Directory'
@@ -33,7 +33,7 @@ export default function App() {
           <Route path="/dashboard" element={<Protected><Dashboard /></Protected>} />
           <Route path="/youth" element={<Protected><YouthCare /></Protected>} />
           <Route path="/elder" element={<Protected><ElderCare /></Protected>} />
-          <Route path="/condition" element={<Protected><ConditionCare /></Protected>} />
+          <Route path="/condition" element={<Protected><ConditionCare /></Protected>} />\n          <Route path="/general" element={<Protected><GeneralCare /></Protected>} />
           <Route path="/assistant" element={<Protected><Assistant /></Protected>} />
           <Route path="/documents" element={<Protected><Documents /></Protected>} />
           <Route path="/directory" element={<Directory />} />

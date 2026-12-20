@@ -22,7 +22,7 @@ def verify_password(password: str, stored: str) -> bool:
             salt = bytes.fromhex(salt_hex)
         elif len(parts) == 3 and parts[0] == "pbkdf2":
             _, iters, digest = parts
-            salt = settings.SECRET_KEY.encode()[:16]
+            salt = b"lifecare-demo-secret-key-change-in-production"[:16]
         else:
             return False
         dk = hashlib.pbkdf2_hmac("sha256", password.encode(), salt, int(iters))

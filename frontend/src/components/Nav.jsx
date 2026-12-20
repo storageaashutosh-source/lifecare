@@ -26,6 +26,7 @@ export default function Nav() {
     ? [
         { to: '/dashboard', label: t('nav.dashboard'), icon: LayoutDashboard },
         { to: '/assistant', label: t('nav.assistant'), icon: Sparkles },
+        { to: '/general', label: 'GeneralCare', icon: HeartPulse },
         { to: '/documents', label: t('nav.documents'), icon: FileText },
         { to: '/directory', label: t('nav.directory'), icon: MapPin },
         { to: '/profile', label: t('nav.profile'), icon: User },

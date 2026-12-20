@@ -11,7 +11,7 @@ export default function Onboarding() {
   const { refreshProfile } = useAuth()
   const navigate = useNavigate()
   const [step, setStep] = useState(0)
-  const [module, setModule] = useState('youth')
+  const [module, setModule] = useState('general')
   const [voice, setVoice] = useState(false)
   const [busy, setBusy] = useState(false)
 
@@ -74,7 +74,7 @@ export default function Onboarding() {
           {[
             { id: 'youth', title: t('mod.youth'), desc: t('mod.youth.desc') },
             { id: 'elder', title: t('mod.elder'), desc: t('mod.elder.desc') },
-            { id: 'condition', title: t('mod.condition'), desc: t('mod.condition.desc') },
+            { id: 'condition', title: t('mod.condition'), desc: t('mod.condition.desc') },\n            { id: 'general', title: 'GeneralCare', desc: L('Everyday health and wellbeing for everyone.', 'सबैका लागि दैनिक स्वास्थ्य र कल्याण।') },
           ].map((m) => (
             <button
               key={m.id}

@@ -4,7 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from .config import settings
 from .database import Base, engine
-from .routers import assistant, auth, content, dashboard, documents, profile, reminders
+from .routers import assistant, auth, content, dashboard, documents, profile, reminders, rewards
 
 Base.metadata.create_all(bind=engine)
 
@@ -31,7 +31,7 @@ app.include_router(assistant.router)
 app.include_router(documents.router)
 app.include_router(reminders.router)
 app.include_router(content.router)
-app.include_router(dashboard.router)
+app.include_router(dashboard.router)\napp.include_router(rewards.router)
 
 
 @app.get("/api/health")

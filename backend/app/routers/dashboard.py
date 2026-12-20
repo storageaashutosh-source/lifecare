@@ -14,11 +14,13 @@ WELCOME = {
         "youth": "Welcome back! Explore trusted health topics, ask anonymous questions, and bust myths — all private and age-appropriate.",
         "elder": "Welcome back! Ask questions with your voice, understand your reports in simple words, and keep your reminders in one place.",
         "condition": "Welcome back! Keep your records organized, understand your reports, and prepare better questions for your next visit.",
+        "general": "Welcome back! Build everyday healthy habits, learn with trusted information, and earn points as you explore.",
     },
     "ne": {
         "youth": "पुनः स्वागत छ! विश्वासिलो स्वास्थ्य विषयहरू हेर्नुहोस्, गोप्य प्रश्न सोध्नुहोस्, र भ्रम तोड्नुहोस् — सबै निजी र उमेरअनुकूल।",
         "elder": "पुनः स्वागत छ! आवाजमा प्रश्न सोध्नुहोस्, रिपोर्ट सरल शब्दमा बुझ्नुहोस्, र रिमाइन्डर एकै ठाउँमा राख्नुहोस्।",
         "condition": "पुनः स्वागत छ! अभिलेख व्यवस्थित राख्नुहोस्, रिपोर्ट बुझ्नुहोस्, र अर्को भेटका लागि राम्रो प्रश्न तयार गर्नुहोस्।",
+        "general": "पुनः स्वागत छ! दैनिक स्वस्थ बानी बनाउनुहोस्, भरपर्दो जानकारी सिक्नुहोस् र विषयहरू हेर्दै अंक कमाउनुहोस्।",
     },
 }
 

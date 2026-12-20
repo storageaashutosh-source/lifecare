@@ -48,6 +48,35 @@ npm run dev                          # http://localhost:5173 (proxies /api → :
 
 All demo data is **clearly labelled SAMPLE data** — no real patient information anywhere.
 
+## Deploy to Vercel (production)
+
+This repository includes a Vercel Python Function for the FastAPI API and a Vite static build for the React frontend. The deployed frontend calls the API on the same origin, so the local-only Vite proxy is not needed in production.
+
+### 1. Create a hosted PostgreSQL database
+
+Create a project in [Supabase](https://supabase.com/) (or another managed PostgreSQL provider). In Supabase, open **Project Settings → Database → Connection string → URI** and copy the Transaction Pooler connection string. Convert the scheme to `postgresql+psycopg://` if it is not already. Keep the password private.
+
+The app creates its SQLAlchemy tables on startup. The old checked-in `backend/lifecare.db` SQLite file is only for local development; its contents are not automatically migrated to the hosted database. Demo users can be recreated by running the seed script against a database you control, or you can register fresh accounts through the deployed signup page.
+
+### 2. Import the GitHub repository into Vercel
+
+1. Open [Vercel](https://vercel.com/new) and import `storageaashutosh-source/lifecare`.
+2. Keep the repository root as the project root. The committed `vercel.json` builds `frontend/` and routes `/api/*` to the FastAPI function.
+3. Add these **Production** environment variables in Vercel (also add Preview if you want preview deployments to work):
+   - `LIFECARE_DATABASE_URL`: your hosted PostgreSQL URI, using `postgresql+psycopg://`.
+   - `LIFECARE_SECRET_KEY`: a unique random secret, at least 32 characters. Generate one with `python -c "import secrets; print(secrets.token_urlsafe(48))"`.
+   - Optional: `LIFECARE_LLM_API_KEY`, `LIFECARE_LLM_BASE_URL`, and `LIFECARE_LLM_MODEL` for the optional LLM polish. The built-in knowledge-base assistant works without them.
+4. Deploy. After deployment, visit `https://YOUR-DOMAIN/api/health`; a healthy deployment returns JSON with `"status": "ok"`.
+5. Test signup, login, profile, reminders, and document upload with a new account. Do not use real patient records until you have completed a privacy/security review and confirmed the hosting, retention, access-control, and regulatory requirements for the data you intend to store.
+
+### 3. Important production notes
+
+- Production startup intentionally fails if Vercel does not have a hosted PostgreSQL URL and a strong `LIFECARE_SECRET_KEY`. Do not deploy with the local SQLite fallback or demo signing key.
+- Password hashes now use a per-account random salt. Existing local demo hashes remain verifiable for compatibility, but the local SQLite file is not automatically copied to Supabase.
+- Demo-account shortcuts are hidden in production by default. They remain available locally; set `VITE_ENABLE_DEMO_ACCOUNTS=true` only for a deliberately isolated demo deployment.
+- Vercel serverless filesystems are ephemeral. This app stores extracted document text and metadata in the database; it does not provide durable binary file storage. Add private object storage before introducing persistent original-file retention.
+- This is a deployment foundation, not a security certification. Add rate limiting, email verification/password reset, database backups, monitoring, and a privacy review before handling real health data.
+
 ## Architecture
 
 ```

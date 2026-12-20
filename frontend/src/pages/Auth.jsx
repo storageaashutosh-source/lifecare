@@ -9,6 +9,7 @@ const DEMO_ACCOUNTS = [
   { email: 'youth@demo.lifecare', label: 'YouthCare demo', accent: 'sky2' },
   { email: 'elder@demo.lifecare', label: 'ElderCare demo', accent: 'brand' },
   { email: 'care@demo.lifecare', label: 'ConditionCare demo', accent: 'violet' },
+  { email: 'general@demo.lifecare', label: 'GeneralCare demo', accent: 'emerald' },
 ]
 
 export default function Auth() {

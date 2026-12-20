@@ -31,7 +31,8 @@ app.include_router(assistant.router)
 app.include_router(documents.router)
 app.include_router(reminders.router)
 app.include_router(content.router)
-app.include_router(dashboard.router)\napp.include_router(rewards.router)
+app.include_router(dashboard.router)
+app.include_router(rewards.router)
 
 
 @app.get("/api/health")

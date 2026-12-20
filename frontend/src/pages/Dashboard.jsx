@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
-  Bell, CalendarClock, FileText, FolderOpen, MapPin, MessageCircleQuestion,
+  Bell, CalendarClock, FileText, FolderOpen, Gift, MapPin, MessageCircleQuestion,
   NotebookPen, Plus, Sparkles, Sun,
 } from 'lucide-react'
 import { api } from '../lib/api'
@@ -46,6 +46,13 @@ export default function Dashboard() {
       title: t('dash.topics'),
       desc: L(`Open ${module === 'youth' ? 'YouthCare' : module === 'elder' ? 'ElderCare' : module === 'condition' ? 'ConditionCare' : 'GeneralCare'}`, `मोड्युल खोल्नुहोस्`),
       color: 'bg-violet-50 text-violet-700',
+    },
+    {
+      to: '/general',
+      icon: Gift,
+      title: L('Wellness rewards', 'स्वास्थ्य पुरस्कार'),
+      desc: L('Learn topics and earn points', 'विषय सिक्नुहोस् र अंक कमाउनुहोस्'),
+      color: 'bg-amber-50 text-amber-700',
     },
     {
       to: '/directory',
@@ -96,7 +103,7 @@ export default function Dashboard() {
       {/* shortcuts */}
       <div className="mt-8">
         <h2 className="text-lg font-bold text-slate-900">{t('dash.quick')}</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {shortcuts.map((s, i) => (
             <Link key={i} to={s.to}>
               <Card className="p-5 hover:shadow-lift hover:-translate-y-0.5 transition-all h-full">

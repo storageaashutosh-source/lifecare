@@ -1,35 +1,30 @@
-"""LIFECARE configuration. Environment-overridable, demo-safe defaults."""
+"""LIFECARE configuration with safe local defaults and strict production settings."""
 import os
 from pathlib import Path
-
-BASE_DIR = Path(__file__).resolve().parent.parent          # .../backend
+BASE_DIR = Path(__file__).resolve().parent.parent
 APP_DIR = BASE_DIR / "app"
 KB_DIR = APP_DIR / "services" / "kb"
-
 
 class Settings:
     APP_NAME = "LIFECARE"
     TAGLINE = "Bridging the Healthcare Information Gap"
-
-    DATABASE_URL = os.getenv(
-        "LIFECARE_DATABASE_URL", f"sqlite:///{BASE_DIR / 'lifecare.db'}"
-    )
-    SECRET_KEY = os.getenv(
-        "LIFECARE_SECRET_KEY", "lifecare-demo-secret-key-change-in-production"
-    )
+    IS_VERCEL = bool(os.getenv("VERCEL"))
+    DATABASE_URL = os.getenv("LIFECARE_DATABASE_URL", f"sqlite:///{BASE_DIR / 'lifecare.db'}")
+    SECRET_KEY = os.getenv("LIFECARE_SECRET_KEY", "")
     TOKEN_TTL_HOURS = 24 * 7
-
-    # Optional LLM integration. When absent the platform runs in clearly
-    # labelled DEMO MODE on the built-in RAG knowledge engine.
     LLM_API_KEY = os.getenv("LIFECARE_LLM_API_KEY", "")
     LLM_BASE_URL = os.getenv("LIFECARE_LLM_BASE_URL", "https://api.openai.com/v1")
     LLM_MODEL = os.getenv("LIFECARE_LLM_MODEL", "gpt-4o-mini")
-
     MAX_UPLOAD_BYTES = 10 * 1024 * 1024
-
+    def __init__(self):
+        if self.IS_VERCEL and not self.DATABASE_URL.startswith(("postgresql://", "postgresql+")):
+            raise RuntimeError("Set LIFECARE_DATABASE_URL to hosted PostgreSQL in Vercel.")
+        if self.IS_VERCEL and len(self.SECRET_KEY) < 32:
+            raise RuntimeError("Set LIFECARE_SECRET_KEY to a random secret of at least 32 characters in Vercel.")
+        if not self.SECRET_KEY:
+            self.SECRET_KEY = "lifecare-local-development-secret-change-before-deploy"
     @property
-    def demo_mode(self) -> bool:
+    def demo_mode(self):
         return not bool(self.LLM_API_KEY)
-
 
 settings = Settings()

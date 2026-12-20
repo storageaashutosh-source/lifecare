@@ -1,0 +1,29 @@
+{
+  "note": "Clearly-labelled SAMPLE documents for demonstration. These contain no real patient information.",
+  "samples": [
+    {
+      "id": "sample-lab-01",
+      "label": "SAMPLE – Routine Blood Test Report",
+      "label_ne": "नमुना – नियमित रगत जाँच रिपोर्ट",
+      "doc_type": "lab",
+      "filename": "sample_routine_blood_report.txt",
+      "text": "LIFECARE DEMONSTRATION LABORATORY - SAMPLE DATA ONLY\nHOSPITAL ID: DEMO-1001 | NAME: [SAMPLE PERSON] | AGE/SEX: 58 / M | DATE: 2026-12-10\n\nCOMPLETE BLOOD COUNT\nHemoglobin: 11.2 g/dL (Ref: 13.0-17.0) - LOW\nTotal Leukocyte Count: 8,900 /uL (Ref: 4,000-11,000)\nPlatelet Count: 245,000 /uL (Ref: 150,000-410,000)\n\nBLOOD SUGAR\nFasting Blood Glucose: 168 mg/dL (Ref: 70-100) - HIGH\nHbA1c: 8.1 % (Ref: 4.0-5.6) - HIGH\n\nLIPID PROFILE\nTotal Cholesterol: 228 mg/dL (Ref: <200) - HIGH\nLDL Cholesterol: 152 mg/dL (Ref: <100) - HIGH\nHDL Cholesterol: 38 mg/dL (Ref: >40) - LOW\nTriglycerides: 190 mg/dL (Ref: <150) - HIGH\n\nKIDNEY FUNCTION\nSerum Creatinine: 1.1 mg/dL (Ref: 0.7-1.3)\nBlood Urea: 32 mg/dL (Ref: 15-40)\n\nLIVER FUNCTION\nSGPT (ALT): 48 U/L (Ref: 7-56)\n\nTHYROID\nTSH: 3.2 uIU/mL (Ref: 0.4-4.0)\n\nREPORTED BY: Dr. [SAMPLE], MD (Pathology) - DEMO REPORT, NOT FOR CLINICAL USE"
+    },
+    {
+      "id": "sample-rx-01",
+      "label": "SAMPLE – Prescription Paper",
+      "label_ne": "नमुना – औषधि पर्ची",
+      "doc_type": "prescription",
+      "filename": "sample_prescription.txt",
+      "text": "LIFECARE DEMONSTRATION CLINIC - SAMPLE DATA ONLY\nPatient: [SAMPLE PERSON] | Age/Sex: 58/M | Date: 2026-12-10\nDiagnosis (Sample): Type 2 Diabetes Mellitus; Hypertension; Iron deficiency anemia\n\nRx:\n1. Metformin 500 mg - BD (twice daily) - after food - 30 days\n2. Amlodipine 5 mg - OD (once daily) - after breakfast - 30 days\n3. Ferrous ascorbate + Folic acid - OD - after dinner - 30 days\n4. Paracetamol 500 mg - SOS (only if fever) - max 3 tabs/day\n\nAdvice (Sample): Low salt diet. Daily 30 min walk. Home BP/sugar monitoring twice daily. Return visit after 4 weeks with all reports.\nReferral: Diet counselling on next visit.\nDr. [SAMPLE], MD (General Medicine) - DEMO PRESCRIPTION, NOT FOR CLINICAL USE"
+    },
+    {
+      "id": "sample-report-01",
+      "label": "SAMPLE – Ultrasound Report",
+      "label_ne": "नमुना – अल्ट्रासाउन्ड रिपोर्ट",
+      "doc_type": "report",
+      "filename": "sample_ultrasound_report.txt",
+      "text": "LIFECARE DEMONSTRATION IMAGING CENTRE - SAMPLE DATA ONLY\nPatient: [SAMPLE PERSON] | Age/Sex: 58/M | Date: 2026-12-08\nUSG Abdomen (Sample findings)\nLiver: Normal in size and echotexture. No focal lesion.\nGallbladder: Normal. No calculus seen.\nKidneys: Right kidney 10.2 cm, left kidney 10.0 cm. No hydronephrosis. No calculus.\nPancreas: Normal. Spleen: Normal.\nImpression (Sample): Normal study. Mild hepatosteatosis (fatty liver, grade I).\nSuggestion: Clinical correlation. Follow-up with treating physician.\nDr. [SAMPLE], MD (Radiology) - DEMO REPORT, NOT FOR CLINICAL USE"
+    }
+  ]
+}

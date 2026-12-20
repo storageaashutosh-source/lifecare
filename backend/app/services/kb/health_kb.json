@@ -1,0 +1,626 @@
+[
+  {
+    "id": "youth-puberty",
+    "modules": ["youth"],
+    "tags": ["puberty", "body changes", "growth", "hormones", "teen", "adolescent", "किशोर", "वृद्धि", "शारीरिक परिवर्तन"],
+    "en": {
+      "title": "What is puberty? Normal body changes",
+      "answer": "Puberty is the natural stage when your body grows and changes from a child's body toward an adult's body, usually between ages 8 and 14. Hormones guide these changes: you grow taller, your body shape changes, skin and hair change, and you start to sweat more. These changes happen at different times for everyone — starting earlier or later than friends is usually normal. Puberty also brings new feelings and emotions, which are a normal part of growing up. If something worries you — like pain, a very early or very late start of changes — a trusted adult or a health worker can help.",
+      "simple": "Puberty is when your body naturally grows from a child's body into an adult's body. Everyone's timing is a little different, and that is usually fine."
+    },
+    "ne": {
+      "title": "किशोरावस्थामा आउने शारीरिक परिवर्तनहरू",
+      "answer": "किशोरावस्था त्यो प्राकृतिक अवस्था हो जसमा शरीरले बालकबाट वयस्कतातर्फ हुने विकास गर्छ, सामान्यतया ८ देखि १४ वर्षको बीचमा। हर्मोनका कारण उचाइ बढ्छ, शरीरको बनावट बदलिन्छ, छाला र कपालमा परिवर्तन आउँछ। हरेक व्यक्तिको समय फरक हुन्छ — छिटो वा ढिलो हुनु सामान्य कुरा हो। यससँगै नयाँ भावनाहरू पनि आउँछन्, जुन विकासको सामान्य भाग हो। कुनै पीडा वा चिन्ता भएमा विश्वासिलो वयस्क वा स्वास्थ्यकर्मीसँग कुरा गर्नुहोस्।",
+      "simple": "किशोरावस्था भनेको शरीरले बालकबाट वयस्कतातर्फ बढ्ने प्राकृतिक प्रक्रिया हो। सबैको समय फरक हुन सक्छ।"
+    },
+    "source": {"name": "WHO – Adolescent health", "url": "https://www.who.int/health-topics/adolescent-health"}
+  },
+  {
+    "id": "youth-menstruation",
+    "modules": ["youth"],
+    "tags": ["menstruation", "period", "menstrual", "cycle", "pad", "मासिकधर्म", "आइरहेको", "पिरियड"],
+    "en": {
+      "title": "Menstrual health: what a normal period is",
+      "answer": "Menstruation (a period) is a normal, healthy part of growing up. A period usually comes every 21–35 days and lasts 2–7 days, with mild cramps, tiredness or mood changes for some people. Using clean pads (or menstrual cups/period underwear), changing them regularly, washing with clean water, and continuing normal bathing keeps you comfortable and healthy. You can go to school, bathe, exercise and eat normally during your period. If bleeding is very heavy (soaking pads every hour), lasts more than 7 days, or pain stops daily activities, speak to a health worker.",
+      "simple": "A period is a normal monthly body process. Keep clean, change pads regularly, and live normally. See a health worker if bleeding is very heavy or pain is severe."
+    },
+    "ne": {
+      "title": "मासिकधर्म स्वास्थ्य: सामान्य मासिक के हो",
+      "answer": "मासिकधर्म वा पिरियड विकासको सामान्य र स्वस्थ भाग हो। यो सामान्यतया २१–३५ दिनमा एक पटक आउँछ र २–७ दिन रहन्छ; कसैलाई हल्का पेट दुख्ने, थकान वा मन परिवर्तन हुन सक्छ। सफा प्याड (वा मेन्स्ट्रुअल कप) प्रयोग गरी नियमित बदल्नुहोस्, सफा पानीले धुनुहोस्। मासिकको बेला स्कुल जान, नुहाउन, व्यायाम गर्न र सामान्य खानपान गर्न सकिन्छ। धेरै धेरै रगत जाने, ७ दिनभन्दा बढी हुने वा पीडाले दैनिक काम रोकिने भए स्वास्थ्यकर्मीसगग भेट्नुहोस्।",
+      "simple": "पिरियड शरीरको सामान्य मासिक प्रक्रिया हो। सफा राख्नुहोस्, नियमित प्याड बदल्नुहोस्। धेरै रगत वा धेरै पीडा भए डाक्टरलाई भेट्नुहोस्।"
+    },
+    "source": {"name": "WHO – Adolescent health", "url": "https://www.who.int/health-topics/adolescent-health"}
+  },
+  {
+    "id": "youth-period-irregular",
+    "modules": ["youth"],
+    "tags": ["irregular periods", "missed period", "cycle", "heavy bleeding", "पिरियड अनियमित", "मासिक नआउनु"],
+    "en": {
+      "title": "Irregular periods: what is common and when to ask for help",
+      "answer": "In the first 1–2 years after periods start, cycles can be irregular — this is very common and usually settles on its own. Stress, big changes in weight, heavy exercise or illness can also affect timing. You should talk to a health worker if: no period has come by age 15, periods were regular for a year then stopped for 3+ months, bleeding lasts longer than 7 days or soaks through pads quickly, or you have severe pain. These are not emergencies usually, but a check-up gives clear answers.",
+      "simple": "Irregular periods are common in the first years. Ask a health worker if periods have not started by age 15, stop suddenly, or bleeding is very heavy or painful."
+    },
+    "ne": {
+      "title": "अनियमित मासिक: कुन सामान्य हो, कहिले सहयोग लिने",
+      "answer": "मासिक सुरु भएको पहिलो १–२ वर्षमा चक्र अनियमित हुनु सामान्य कुरा हो र बिस्तारै मिल्छ। तनाव, तौलमा ठूलो परिवर्तन, अत्यधिक व्यायाम वा बिरामीले पनि असर गर्छ। यी अवस्थामा स्वास्थ्यकर्मीसँग कुरा गर्नुहोस्: १५ वर्षसम्म मासिक नआउनु, नियमित मासिक ३ महिनाभन्दा बढी रोकिनु, ७ दिनभन्दा बढी वा प्याड छिटोछिटो भिज्ने गरी धेरै रगत जानु, वा अत्यधिक पीडा हुनु। यी सामान्यतया आपत्कालीन होइनन्, तर जाँचले स्पष्ट उत्तर दिन्छ।",
+      "simple": "सुरुका वर्षहरूमा अनियमित मासिक सामान्य हो। १५ वर्षसम्म नआउनु, रोकिनु वा धेरै रगत जानु भए स्वास्थ्यकर्मीलाई भेट्नुहोस्।"
+    },
+    "source": {"name": "WHO – Adolescent health", "url": "https://www.who.int/health-topics/adolescent-health"}
+  },
+  {
+    "id": "youth-consent",
+    "modules": ["youth"],
+    "tags": ["consent", "boundaries", "personal space", "safe touch", "unsafe touch", "सहमति", "व्यक्तिगत सीमा", "सुरक्षित स्पर्श"],
+    "en": {
+      "title": "Consent and personal boundaries",
+      "answer": "Consent means freely saying yes — and you can change your mind at any time. Your body belongs to you: no one should touch you, look at your body, or share images of you without your clear permission. Safe touches (like a doctor's examination with a trusted adult present, or a friendly hug you want) feel respectful; unsafe touches make you scared, confused or uncomfortable. If someone crosses your boundaries, it is NEVER your fault. Tell a trusted adult — a parent, teacher, or health worker — and in Nepal you can call the Child Helpline 1098 (free, 24/7).",
+      "simple": "Consent means a free 'yes' that can be changed any time. Your body is yours. If anyone crosses your boundaries, tell a trusted adult — it is never your fault. Child Helpline: 1098."
+    },
+    "ne": {
+      "title": "सहमति र व्यक्तिगत सीमा",
+      "answer": "सहमति भनेको स्वतन्त्र रूपमा दिइएको 'हो' हो — जुन कुनै पनि बेला फिर्ता लिन सकिन्छ। शरीर तपाईंको आफ्नै हो: तपाईंको स्पष्ट अनुमति बिना कसैले पनि छुनु, हेर्नु वा फोटो/भिडियो सार्वजनिक गर्नु हुँदैन। सुरक्षित स्पर्श सम्मानजनक हुन्छ; असुरक्षित स्पर्शले डर, असहजता वा चिन्ता दिन्छ। कसैले तपाईंको सीमा नाघ्यो भने त्यो कहिल्यै तपाईंको दोष होइन। विश्वासिलो वयस्क — आमा/बुबा, शिक्षक वा स्वास्थ्यकर्मी — लाई भन्नुहोस्। नेपालमा बाल हेल्पलाइन १०९८ (निःशुल्क) मा सम्पर्क गर्न सकिन्छ।",
+      "simple": "सहमति भनेको आफ्नो स्वतन्त्र 'हो' हो, जुन फिर्ता लिन सकिन्छ। सीमा नाघिएमा विश्वासिलो वयस्कलाई भन्नुहोस् — दोष तपाईंको होइन। बाल हेल्पलाइन:१०९८।"
+    },
+    "source": {"name": "UNICEF – Child protection", "url": "https://www.unicef.org/protection/"}
+  },
+  {
+    "id": "youth-relationships",
+    "modules": ["youth"],
+    "tags": ["healthy relationships", "pressure", "friendship", "boyfriend", "girlfriend", "respect", "स्वस्थ सम्बन्ध", "दबाब"],
+    "en": {
+      "title": "Healthy relationships and recognizing pressure",
+      "answer": "Healthy relationships — with friends, family or anyone special — are built on respect, honesty, equality and the freedom to say no. Warning signs of an unhealthy relationship include: someone pressuring you (for photos, secrets, or anything you are not ready for), checking your phone constantly, isolating you from friends, blaming you for their anger, or threatening you. Pressure is never love. If a relationship feels frightening or controlling, talk to someone you trust. Good friends and partners accept your 'no' the first time.",
+      "simple": "Good relationships are based on respect and the freedom to say no. Pressure, control or threats are warning signs. Talk to a trusted person if something feels wrong."
+    },
+    "ne": {
+      "title": "स्वस्थ सम्बन्ध र दबाब पहिचान गर्ने",
+      "answer": "स्वस्थ सम्बन्ध सम्मान, इमानदारी, समानता र 'हैन' भन्ने स्वतन्त्रतामा आधारित हुन्छ। अस्वस्थ सम्बन्धका संकेतहरू: कसैले फोटो, रहस्य वा तपाईं तयार नभएको कुरामा दबाब दिनु; निरन्तर फोन जाँच्नु; साथीहरूबाट छुट्याउनु; आफ्नो रिसलाई तपाईंमाथि दोष लगाउनु; वा धम्की दिनु। दबाब कहिल्यै माया होइन। सम्बन्ध डरलागदो वा नियन्त्रण गर्ने लाग्यो भने विश्वासिलो व्यक्तिसँग कुरा गर्नुहोस्। राम्रो साथीले तपाईंको 'हैन' पहिलो पटकमै स्वीकार गर्छ।",
+      "simple": "राम्रो सम्बन्ध सम्मान र 'हैन' भन्ने अधिकारमा आधारित हो। दबाब वा धम्की देखियो भने विश्वासिलो व्यक्तिसँग कुरा गर्नुहोस्।"
+    },
+    "source": {"name": "WHO – Violence prevention", "url": "https://www.who.int/health-topics/violence"}
+  },
+  {
+    "id": "youth-nutrition",
+    "modules": ["youth"],
+    "tags": ["nutrition", "food", "iron", "anemia", "healthy eating", "dal bhat", "पोषण", "खाना", "आइरन", "रक्तअल्पता"],
+    "en": {
+      "title": "Eating well as a teenager (including iron-rich foods)",
+      "answer": "Growing bodies need regular, balanced meals: dal-bhat with vegetables, eggs or beans, milk or curd, seasonal fruits, and plenty of water. Iron is especially important during adolescence (and during periods) — good sources are lentils (dal), beans, spinach, green leafy vegetables, eggs and liver. Eating vitamin C (like amla, orange, tomato or lemon) with iron foods helps your body absorb iron. Try to limit packaged snacks, sugary drinks and instant noodles — they fill you up but give little nutrition. Skipping meals, especially breakfast, can affect energy, concentration and growth.",
+      "simple": "Eat regular meals with dal, vegetables, eggs or beans, fruit and water. Iron-rich foods (dal, greens, eggs) plus vitamin C keep your blood healthy. Limit sugary snacks and drinks."
+    },
+    "ne": {
+      "title": "किशोरावस्थाको सन्तुलित खानपान (आइरनयुक्त खाना)",
+      "answer": "बढ्दो शरीरलाई नियमित, सन्तुलित खाना चाहिन्छ: दालभात तरकारीसहित, अण्डा वा सिमी, दूध वा दही, मौसमी फलफूल र पर्याप्त पानी। किशोरावस्था (र मासिकको बेला) मा आइरन विशेष महत्त्वपूर्ण छ — दाल, सिमी, पालुङो, हरियो सागपात, अण्डा र कलेजोमा धेरै पाइन्छ। आइरनयुक्त खानासँग अमला, सुन्तला, टमाटर वा कागती (भिटामिन सी) खाने हो भने शरीरले आइरन राम्रोसँग सोस्छ। प्याकेट स्न्याक्स, मिठो पेय र इन्स्ट्यान्ट नुडल्स कम खानुहोस्। बिहानको खाना छोड्नुले ऊर्जा र एकाग्रतामा असर पार्छ।",
+      "simple": "नियमित सन्तुलित खाना खानुहोस्: दाल, तरकारी, अण्डा/सिमी, फलफूल र पानी। आइरनयुक्त खाना र भिटामिन सी ले रक्त स्वस्थ राख्छ।"
+    },
+    "source": {"name": "WHO – Healthy diet", "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"}
+  },
+  {
+    "id": "youth-mental-health",
+    "modules": ["youth"],
+    "tags": ["stress", "anxiety", "exam", "mental health", "sad", "mood", "sleep", "तनाव", "मानसिक स्वास्थ्य", "चिन्ता"],
+    "en": {
+      "title": "Stress, exam anxiety and mental health",
+      "answer": "Feeling stressed, worried or sad sometimes is normal — exams, family pressure and changes can all affect mood. Helpful habits: regular sleep (8–10 hours), daily movement, talking to a friend or trusted adult, and breaking study into small steps. If low or anxious feelings last more than two weeks, stop you from school or sleep, or you have thoughts of hurting yourself, please reach out to a counselor or doctor — these feelings are treatable, not weakness. In Nepal, Patan Hospital's mental health services are reachable at 1166, and TPO Nepal (tponepal.org) provides community mental health support.",
+      "simple": "Sometimes feeling worried or sad is normal. Sleep well, move daily, and talk to someone. If bad feelings last more than two weeks or you think of self-harm, tell a counselor or doctor — help works. Mental health line: 1166."
+    },
+    "ne": {
+      "title": "तनाव, परीक्षा चिन्ता र मानसिक स्वास्थ्य",
+      "answer": "कहिलेकाहीं तनावित, चिन्तित वा उदास महसुस हुनु सामान्य हो — परीक्षा, पारिवारिक दबाब र परिवर्तनले मनलाई असर गर्छ। उपयोगी बानी: नियमित निद्रा (८–१० घण्टा), दैनिक शारीरिक गतिविधि, साथी वा विश्वासिलो वयस्कसँग कुरा गर्ने, र पढाइलाई सानो भागमा बाँड्ने। उदासी वा चिन्ता दुई हप्ताभन्दा बढी रह्यो, स्कुल/निद्रा रोकियो, वा आफैंलाई हान्ने विचार आयो भने काउन्सेलर वा डाक्टरलाई भन्नुहोस् — यो उपचारयोग्य छ, कमजोरी होइन। नेपालमा पाटन अस्पताल मानसिक स्वास्थ्य सेवा ११६६ र TPO Nepal (tponepal.org) ले सहयोग गर्छन्।",
+      "simple": "कहिलेकाहीं चिन्ता वा उदासी सामान्य हो। राम्रो निद्रा लिनुहोस्, कुरा गर्नुहोस्। दुई हप्ताभन्दा बढी रह्यो भने काउन्सेलर/डाक्टरलाई भेट्नुहोस्। मानसिक स्वास्थ्य लाइन:११६६।"
+    },
+    "source": {"name": "WHO – Mental health", "url": "https://www.who.int/health-topics/mental-health"}
+  },
+  {
+    "id": "youth-hygiene",
+    "modules": ["youth"],
+    "tags": ["hygiene", "bathing", "acne", "skin", "teeth", "clean", "सरसफाइ", "स्वच्छता", "दाँत"],
+    "en": {
+      "title": "Daily hygiene during adolescence",
+      "answer": "As your body changes, daily care keeps you healthy and confident: bathe daily with soap and clean water, wear clean clothes and undergarments, wash hands with soap after using the toilet and before eating, brush teeth twice a day, and keep nails short and clean. Acne (pimples) is very common in puberty — wash your face gently twice daily, do not squeeze pimples, and eat less oily food; if acne is severe, a health worker can help. Sweating more is normal; using deodorant and changing clothes helps.",
+      "simple": "Bath daily, wash hands with soap, brush teeth twice a day, wear clean clothes. Pimples are common in puberty — do not squeeze them."
+    },
+    "ne": {
+      "title": "किशोरावस्थाको दैनिक सरसफाइ",
+      "answer": "शरीर बदल्दा दैनिक हेरचाहले स्वस्थ र आत्मविश्वास दुवै दिन्छ: साबुन र सफा पानीले दैनिक नुहाउनुहोस्, सफा लुगा लगाउनुहोस्, शौचालयपछि र खानुअघि साबुनले हात धुनुहोस्, दिनमा दुई पटक दाँत माझ्नुहोस्, खुट्टाका नङ्छोटो र सफा राख्नुहोस्। किशोरावस्थामा दाना (फोक्सी) निकै सामान्य हो — अनुहार बिस्तारै दुई पटक धुनुहोस्, निचोड्नु हुँदैन; गम्भीर भए स्वास्थ्यकर्मीलाई देखाउनुहोस्। पसिना बढ्नु सामान्य हो।",
+      "simple": "दैनिक नुहाउनुहोस्, साबुनले हात धुनुहोस्, दाँत माझ्नुहोस्। दाना निचोड्नु हुँदैन।"
+    },
+    "source": {"name": "WHO – WASH and health", "url": "https://www.who.int/health-topics/water-sanitation-and-hygiene-wash"}
+  },
+  {
+    "id": "youth-infections-education",
+    "modules": ["youth"],
+    "tags": ["sti", "hiv", "infection", "protection", "condom", "confidential", "यौन संक्रमण", "एचआइभी", "सुरक्षा"],
+    "en": {
+      "title": "Sexual infections: how they spread and where to get confidential help",
+      "answer": "Sexually transmitted infections (including HIV) are caused by germs passed through intimate sexual contact — not by sharing food, toilets, hugs or mosquito bites. The only fully reliable protection against both infection and pregnancy is not having intimate contact; correct and consistent use of condoms greatly reduces risk if someone is sexually active. Many infections have no obvious symptoms, so testing is the only way to know. Testing and treatment in Nepal is available confidentially at government hospitals and through FPAN (fpan.org) clinics — health workers keep your information private. If you have questions or worries, asking early is a responsible choice.",
+      "simple": "These infections spread through intimate sexual contact only — not through hugs, food or toilets. Condoms reduce risk. Free, confidential testing exists in Nepal (government hospitals, FPAN). Asking for help early is smart."
+    },
+    "ne": {
+      "title": "यौन संक्रमण: फैलिने तरिका र गोप्य सहयोग कहाँ पाइन्छ",
+      "answer": "यौन संक्रमण (एचआइभी सहित) घनिष्ठ यौन सम्पर्कबाट फैलिने जीवाणुहरूले हुन्छ — एकै खाना, शौचालय, आलिङ्गन वा लामखुट्टेले हुँदैन। संक्रमण र गर्भधारण दुवैबाट पूर्ण सुरक्षा भनेको यौन सम्पर्क नगर्नु हो; यौन सक्रिय भएमा कन्डोमको सही र निरन्तर प्रयोगले जोखिम कम गर्छ। धेरै संक्रमणमा लक्षण देखिँदैन, त्यसैले जाँच नै उपाय हो। नेपालमा सरकारी अस्पताल र FPAN (fpan.org) क्लिनिकमा गोप्य जाँच र उपचार उपलब्ध छ — स्वास्थ्यकर्मीले जानकारी गोप्य राख्छन्। चिन्ता भएमा छिटो सोध्नुहोस्, यो जिम्मेवार कदम हो।",
+      "simple": "यी संक्रमण यौन सम्पर्कबाट मात्र फैलिन्छ। कन्डोमले जोखिम घटाउँछ। नेपालमा गोप्य जाँच उपलब्ध छ (सरकारी अस्पताल, FPAN)।"
+    },
+    "source": {"name": "WHO – Sexually transmitted infections", "url": "https://www.who.int/health-topics/sexually-transmitted-infections"}
+  },
+  {
+    "id": "youth-hpv-vaccine",
+    "modules": ["youth"],
+    "tags": ["hpv", "vaccine", "vaccination", "immunization", "cervical cancer", "टीका", "खोक्री", "क्यान्सर"],
+    "en": {
+      "title": "HPV vaccine and adolescent vaccines in Nepal",
+      "answer": "Vaccines train your body to prevent serious diseases before they happen. The HPV vaccine protects against the virus that causes cervical cancer — Nepal's Ministry of Health and Population introduced HPV vaccination for adolescent girls (typically around age 9–14, through schools and health facilities); it is most effective before exposure to the virus, and it is free in the national programme. Tetanus-diphtheria (Td) boosters in school grades 6/7 and 10 are also part of the national schedule. Vaccines offered through the government programme are safe, tested and free — a parent or guardian's consent is arranged through schools.",
+      "simple": "The HPV vaccine prevents cervical cancer and works best in early adolescence. Nepal's government programme gives it free to adolescent girls. Td boosters are also given in school. Vaccines are safe and tested."
+    },
+    "ne": {
+      "title": "एचपीभी टीका र किशोर टीकाकरण (नेपाल)",
+      "answer": "टीकाले शरीरलाई गम्भीर रोगबाट जोगाउन तयार गर्छ। एचपीभी टीकाले सर्भाइकल क्यान्सर गर्ने भाइरसबाट जोगाउँछ — नेपाल स्वास्थ्य मन्त्रालयले किशोरीहरू (सामान्यतया ९–१४ वर्ष, स्कुल र स्वास्थ्य चौकीमार्फत) लाई एचपीभी टीका दिने राष्ट्रिय कार्यक्रम सञ्चालन गर्दैछ; यो राष्ट्रिय कार्यक्रमअन्तर्गत निःशुल्क छ। स्कुलमा दिइने टिटनेस-डिप्थेरिया (टीडी) बूस्टर पनि राष्ट्रिय तालिकाको भाग हो। सरकारी कार्यक्रमका टीका सुरक्षित, परीक्षित र निःशुल्क छन्।",
+      "simple": "एचपीभी टीकाले सर्भाइकल क्यान्सरबाट जोगाउँछ। नेपाल सरकारले किशोरीहरूलाई यो निःशुल्क दिन्छ। टीका सुरक्षित छ।"
+    },
+    "source": {"name": "Ministry of Health and Population, Nepal – Immunization", "url": "https://mohp.gov.np/english/"}
+  },
+  {
+    "id": "youth-substances",
+    "modules": ["youth"],
+    "tags": ["tobacco", "alcohol", "drugs", "smoking", "vaping", "refusal", "धुम्रपान", "मदिरा", "मादकद्रव्य"],
+    "en": {
+      "title": "Tobacco, alcohol and drugs: facts and refusal skills",
+      "answer": "Tobacco (including vaping), alcohol and drugs affect the growing teenage brain more strongly than the adult brain — they harm memory, learning, mood and judgment, and addiction can start quickly. In Nepal, selling tobacco and alcohol to minors is illegal. If someone pressures you: say a clear 'no, I don't want to', change the subject or leave, stay with friends who respect your choice, and have a trusted adult you can call. If you or a friend already struggles with substance use, help is available — the Mental Health line 1166 and school counselors can guide you without judgment.",
+      "simple": "Tobacco, vape, alcohol and drugs harm the growing brain and addiction starts easily. Saying a clear 'no' and leaving is strong, not weak. Help exists: call 1166 or talk to a trusted adult."
+    },
+    "ne": {
+      "title": "धुम्रपान, मदिरा र मादकद्रव्य: तथ्य र 'हैन' भन्ने सीप",
+      "answer": "तम्बाखु (भ्याप सहित), रक्सी र मादकद्रव्यले बढ्दो किशोर मस्तिष्कलाई वयस्कभन्दा बढी असर गर्छ — स्मरणशक्ति, सिकाइ, मन र निर्णयमा हानि पुग्छ, र लत छिटो लाग्न सक्छ। नेपालमा नाबालिगलाई तम्बाखु र मदिरा बेच्न गैरकानुनी छ। कसैले दबाब दियो भने: स्पष्ट 'हैन, मलाई चाहिँदैन' भन्नुहोस्, विषय परिवर्तन गर्नुहोस् वा हट्नुहोस्, तपाईंको निर्णय सम्मान गर्ने साथीसँगै रहनुहोस्। तपाईं वा साथीलाई समस्या छ भने सहयोग उपलब्ध छ — मानसिक स्वास्थ्य लाइन ११६६ र विद्यालय काउन्सेलर निर्णय नगरी सहयोग गर्छन्।",
+      "simple": "तम्बाखु, रक्सी र मादकद्रव्यले बढ्दो मस्तिष्कलाई हानि गर्छ। 'हैन' भन्नु साहसी काम हो। सहयोग: ११६६।"
+    },
+    "source": {"name": "WHO – Tobacco", "url": "https://www.who.int/health-topics/tobacco"}
+  },
+  {
+    "id": "youth-confidential-help",
+    "modules": ["youth"],
+    "tags": ["help", "helpline", "confidential", "where to ask", "fpn", "childline", "सहयोग", "हेल्पलाइन", "गोप्य"],
+    "en": {
+      "title": "Where young people can get confidential help in Nepal",
+      "answer": "You have the right to accurate health information and private, respectful care. Trusted options in Nepal include: your school health counsellor or the nearest health post/primary health centre; FPAN (Family Planning Association of Nepal, fpan.org) youth-friendly clinics for confidential counselling, STI services and general health questions; the national Child Helpline 1098 (free, 24/7) for protection concerns; and the Patan Hospital mental health line 1166 for emotional distress. When you visit a health worker, you can ask to speak privately, and they should keep your information confidential unless you are in danger.",
+      "simple": "You can get private, respectful health help at school, your local health post, or FPAN clinics. Free lines: Child Helpline 1098, Mental health 1166. Your questions deserve real answers."
+    },
+    "ne": {
+      "title": "नेपालमा किशोरहरूले गोप्य सहयोग कहाँ पाउने",
+      "answer": "सही स्वास्थ्य जानकारी र गोप्य, सम्मानजनक सेवा पाउनु तपाईंको अधिकार हो। नेपालमा विश्वासिलो विकल्पहरू: विद्यालय स्वास्थ्य काउन्सेलर वा नजिकको स्वास्थ्य चौकी/प्राथमिक स्वास्थ्य केन्द्र; FPAN (फ्यामिली प्लानिङ एसोसिएसन अफ नेपाल, fpan.org) को किशोर-मैत्री क्लिनिकमा गोप्य परामर्श र जाँच; राष्ट्रिय बाल हेल्पलाइन १०९८ (निःशुल्क, २४/७); र पाटन अस्पताल मानसिक स्वास्थ्य लाइन ११६६। स्वास्थ्यकर्मीसँग एक्लै कुरा गर्न माग्न सकिन्छ, उनीहरूले जानकारी गोप्य राख्नुपर्छ (तपाईं खतरामा नभएसम्म)।",
+      "simple": "स्कुल, स्वास्थ्य चौकी वा FPAN क्लिनिकमा गोप्य सहयोग पाइन्छ। निःशुल्क लाइन: बाल हेल्पलाइन १०९८, मानसिक स्वास्थ्य ११६६।"
+    },
+    "source": {"name": "Family Planning Association of Nepal (FPAN)", "url": "https://fpan.org"}
+  },
+  {
+    "id": "youth-body-image",
+    "modules": ["youth"],
+    "tags": ["body image", "self esteem", "comparison", "social media", "आत्मसम्मान", "शरीर"],
+    "en": {
+      "title": "Body image and self-esteem",
+      "answer": "Bodies come in many shapes, sizes and skin tones — and during puberty they change at different speeds. Images online are often filtered or edited, so comparing yourself to them is like comparing to a drawing. Health is about how your body feels and works — energy, sleep, strength — not about a number on a scale. Helpful habits: follow accounts that make you feel good, move your body in ways you enjoy, eat to nourish yourself, and notice when comparison turns into constant self-criticism. If body worries start controlling your eating or daily life, talking to a counselor really helps.",
+      "simple": "All bodies grow differently, and online pictures are often edited. Health is about feeling and functioning well. If body worries control your eating or life, talk to a counselor."
+    },
+    "ne": {
+      "title": "शरीर प्रतिको दृष्टिकोण र आत्मसम्मान",
+      "answer": "शरीरहरू विभिन्न आकार, रङ र गतिमा हुन्छन् — किशोरावस्थामा प्रत्येकको परिवर्तन फरक गतिमा हुन्छ। अनलाइन फोटोहरू प्रायः फिल्टर वा सम्पादित हुन्छन्, त्यसैले तुलना गर्नु उचित होइन। स्वास्थ्य भनेको शरीरले कस्तो महसुस गर्छ र कसरी काम गर्छ — ऊर्जा, निद्रा, बल — तौलको संख्या मात्र होइन। उपयोगी बानी: आफैंलाई राम्रो लाग्ने कुरा फलो गर्ने, मन पर्ने गरी शरीर चलाउने, पोषणका लागि खाने। शरीरको चिन्ताले खानपान वा दैनिक जीवन नियन्त्रण गर्न थाल्यो भने काउन्सेलरसँग कुरा गर्नुहोस्।",
+      "simple": "हरेक शरीर फरक गतिमा बढ्छ। अनलाइन फोटो सम्पादित हुन्छ। स्वास्थ्य भनेको राम्रो महसुस र काम गर्नु हो।"
+    },
+    "source": {"name": "WHO – Adolescent health", "url": "https://www.who.int/health-topics/adolescent-health"}
+  },
+  {
+    "id": "elder-prescription",
+    "modules": ["elder"],
+    "tags": ["prescription", "medicine", "dosage", "od", "bd", "tds", "पर्ची", "औषधि", "खुराक"],
+    "en": {
+      "title": "Understanding your prescription (doctor's medicine paper)",
+      "answer": "A prescription tells you which medicine to take, how much, and when. Common short forms: OD = once a day; BD = twice a day; TDS = three times a day; QHS or HS = at bedtime; SOS = only when needed; AC = before food; PC = after food. 'mg' is the strength of one dose. Important safety rules: take the exact amount written (never more or less), finish the course if the doctor says so, never share your medicine with others, and keep the paper safe so you can show it at your next visit. If a word is unclear, ask your pharmacist or doctor to explain — asking is always allowed.",
+      "simple": "Your prescription shows the medicine name, dose and timing. OD means once daily, BD twice daily, TDS three times daily. Take exactly what is written — ask if anything is unclear."
+    },
+    "ne": {
+      "title": "औषधि पर्ची बुझ्ने तरिका",
+      "answer": "पर्चीमा कुन औषधि, कति खुराक र कहिले खाने लेखिएको हुन्छ। सामान्य संक्षिप्त नाम: OD = दिनमा एक पटक; BD = दिनमा दुई पटक; TDS = दिनमा तीन पटक; HS = सुत्नुअघि; SOS = आवश्यक परेमा मात्र; AC = खानाअघि; PC = खानापछि। 'mg' भनेको एक खुराकको मात्रा हो। महत्त्वपूर्ण नियम: लेखेको मात्रा नै लिनुहोस् (बढी वा कम होइन), डाक्टरले भनेसम्म कोर्स पूरा गर्नुहोस्, औषधि अरूलाई नदिनुहोस्, र पर्ची सुरक्षित राख्नुहोस्। कुनै कुरा अस्पष्ट भए फार्मासिस्ट वा डाक्टरसँग सोध्नुहोस् — सोध्नु सधैं उचित छ।",
+      "simple": "पर्चीमा औषधि, खुराक र समय लेखिएको हुन्छ। OD एक पटक, BD दुई पटक, TDS तीन पटक। लेखेको मात्रा नै लिनुहोस्।"
+    },
+    "source": {"name": "WHO – Medication safety / patient safety", "url": "https://www.who.int/patientsafety/medication-safety"}
+  },
+  {
+    "id": "elder-terms",
+    "modules": ["elder"],
+    "tags": ["medical terms", "terminology", "simple words", "meaning", "शब्द", "अर्थ", "चिकित्सा शब्द"],
+    "en": {
+      "title": "Medical words in simple language",
+      "answer": "Here are common words explained simply: Hypertension = high blood pressure. Diabetes = too much sugar in the blood. Acute = started recently. Chronic = lasting a long time. Diagnosis = the doctor's conclusion about what condition you have. Prognosis = how the condition is expected to go. Benign = not dangerous. Malignant = cancerous. Inflammation = swelling with redness/pain. Dosage = how much medicine to take. Fasting = not eating before a test. Biopsy = taking a tiny piece of tissue to examine. Ask your doctor or pharmacist to translate any word you meet — good care includes clear language.",
+      "simple": "Hypertension = high blood pressure. Diabetes = high blood sugar. Acute = new. Chronic = long-term. Fasting = no food before a test. Always ask what any word means."
+    },
+    "ne": {
+      "title": "चिकित्सा शब्दहरू सरल भाषामा",
+      "answer": "सामान्य शब्दहरूको सरल अर्थ: उच्च रक्तचाप (हाइपरटेन्सन) = रक्तचाप बढेको। मधुमेह = रगतमा चिनी बढेको। एक्यूट = नयाँ सुरु भएको। क्रोनिक = लामो समयदेखि भएको। निदान = डाक्टरको निष्कर्ष। बिनाइन = खतराहीन। म्यालिग्न्यान्ट = क्यान्सरयुक्त। सूजन = रातोपना/पीडासहितको फोल्नु। खुराक = कति औषधि लिने। उपवास = जाँचअघि नखानु। बायोप्सी = जाँचका लागि सानो तुकडो लिनु। कुनै पनि शब्द बुझ्न नसक्नुहुने भए डाक्टर वा फार्मासिस्टलाई सोध्नुहोस्।",
+      "simple": "उच्च रक्तचाप = रक्तचाप बढेको। मधुमेह = चिनी बढेको। उपवास = जाँचअघि नखानु। नबुझेको शब्द सधैं सोध्नुहोस्।"
+    },
+    "source": {"name": "WHO – People-centred health services", "url": "https://www.who.int/health-topics/service-delivery"}
+  },
+  {
+    "id": "elder-hypertension",
+    "modules": ["elder", "condition"],
+    "tags": ["hypertension", "blood pressure", "bp", "high bp", "रक्तचाप", "उच्च रक्तचाप", "बिपी"],
+    "en": {
+      "title": "High blood pressure explained simply",
+      "answer": "Blood pressure is the force of blood pushing against your artery walls. When it stays too high for a long time, the heart, brain, kidneys and eyes can be damaged — usually without any warning feeling, which is why it is called the 'silent' condition. It is measured with two numbers (for example 130/80): the first is the pressure when the heart beats, the second when it rests. What helps: taking prescribed medicine every day at the same time, less salt, more vegetables, daily light activity, not smoking, and regular checks. Never stop medicine because you 'feel fine' — feeling fine is what treatment is achieving.",
+      "simple": "High blood pressure quietly harms the heart, brain and kidneys. Measure it regularly, take your daily medicine exactly, eat less salt, and do not stop medicine because you feel fine."
+    },
+    "ne": {
+      "title": "उच्च रक्तचाप सरल भाषामा",
+      "answer": "रक्तचाप भनेको रगतले धमनीको भित्तामा गर्ने दबाब हो। यो लामो समयसम्म बढी रह्यो भने मुटु, मस्तिष्क, मिर्गौला र आँखामा क्षति हुन्छ — प्रायः कुनै लक्षण बिना, त्यसैले 'साइलेन्ट' रोग भनिन्छ। यो दुई संख्यामा नापिन्छ (जस्तै १३०/८०): पहिलो मुटु धड्केको बेलाको, दोस्रो विश्रामको। उपयोगी: डाक्टरले लेखेको औषधि हरेक दिन एउटै समयमा लिनुहोस्, नुन कम गर्नुहोस्, तरकारी बढी, हल्का दैनिक गतिविधि, धुम्रपान नगर्नुहोस्, नियमित नाप्नुहोस्। 'म राम्रो छु' भनेर औषधि नछोड्नुहोस् — राम्रो महसुस हुनु उपचारको सफलता हो।",
+      "simple": "बढेको रक्तचापले चुपचाप हानि पुर्‍याउँछ। नियमित नाप्नुहोस्, औषधि नियमित लिनुहोस्, नुन कम खानुहोस्।"
+    },
+    "source": {"name": "WHO – Hypertension", "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension"}
+  },
+  {
+    "id": "elder-diabetes",
+    "modules": ["elder", "condition"],
+    "tags": ["diabetes", "sugar", "blood sugar", "insulin", "hba1c", "मधुमेह", "चिनी", "इन्सुलिन"],
+    "en": {
+      "title": "Diabetes explained simply",
+      "answer": "Diabetes means there is too much sugar (glucose) in the blood. In type 2, the body still makes insulin but does not use it well; in type 1, the body makes very little insulin. Long-term high sugar can harm eyes, kidneys, feet, nerves and the heart — but good control protects all of them. Basics: take medicines/insulin exactly as prescribed, choose meals with more vegetables, dal and whole grains and less sugary drinks and sweets, stay active, check sugar as advised, and examine your feet daily for cuts or wounds. Ask your doctor what your HbA1c (a 3-month sugar average) target is, and keep a small log of readings to show at visits.",
+      "simple": "Diabetes is too much sugar in the blood. Take your medicine exactly, eat more vegetables and dal, less sweets, move daily, check your feet every day, and keep a sugar log."
+    },
+    "ne": {
+      "title": "मधुमेह सरल भाषामा",
+      "answer": "मधुमेह भनेको रगतमा चिनी (ग्लुकोज) बढेको अवस्था हो। टाइप २ मा शरीरले इन्सुलिन बनाउँछ तर राम्रोसँग प्रयोग गर्दैन। लामो समय चिनी बढी रहँदा आँखा, मिर्गौला, खुट्टा, स्नायु र मुटुमा क्षति हुन्छ — तर राम्रो नियन्त्रणले सबै जोगाउँछ। आधारभूत कुरा: औषधि/इन्सुलिन डाक्टरले लेखेअनुसार लिनुहोस्, तरकारी, दाल र अन्न बढी र मिठो पेय/मिठाई कम खानुहोस्, दैनिक सक्रिय रहनुहोस्, सल्लाहअनुसार चिनी नाप्नुहोस्, र हरेक दिन खुट्टा जाँच्नुहोस्। डाक्टरसँग आफ्नो HbA1c (३ महिनाको औसत चिनी) लक्ष्य सोध्नुहोस् र नापका नतिजा नोट गर्नुहोस्।",
+      "simple": "मधुमेह = रगतमा चिनी बढेको। औषधि नियमित, खानपान सन्तुलित, खुट्टा दैनिक जाँच्नुहोस्।"
+    },
+    "source": {"name": "WHO – Diabetes", "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes"}
+  },
+  {
+    "id": "elder-lab-report",
+    "modules": ["elder", "condition"],
+    "tags": ["lab report", "blood test", "hemoglobin", "cholesterol", "creatinine", "report", "जाँच रिपोर्ट", "रगत जाँच", "हिमोग्लोबिन"],
+    "en": {
+      "title": "Understanding common lab test values",
+      "answer": "Lab reports list tests with your value and a 'reference range' (the usual healthy range). Common examples: Hemoglobin (Hb) carries oxygen — low values suggest anemia (fatigue, weakness). Fasting blood sugar tests sugar after not eating 8 hours; HbA1c shows the 3-month sugar average for diabetes monitoring. Cholesterol includes LDL ('bad' — higher is worse) and HDL ('good' — higher is better). Creatinine reflects kidney function — rising values need attention. Important: a value slightly outside the range is not automatically a disease — doctors read results together with your age, history and symptoms. Keep all reports in one folder, newest first, and bring them to every visit.",
+      "simple": "The report shows your value and a usual healthy range. Low hemoglobin can mean anemia; sugar tests watch diabetes; LDL cholesterol should be lower; creatinine reflects kidneys. Bring all reports to your doctor."
+    },
+    "ne": {
+      "title": "सामान्य जाँच मानहरू बुझ्ने",
+      "answer": "जाँच रिपोर्टमा परीक्षण, तपाईंको मान र सामान्य दायरा (reference range) लेखिएको हुन्छ। उदाहरण: हिमोग्लोबिन (Hb) ले अक्सिजन बोक्छ — कम भए रक्तअल्पता (थकान, कमजोरी) को संकेत। फास्टिङ रगत चिनीले उपवासपछिको चिनी देखाउँछ; HbA1c ले ३ महिनाको औसत चिनी देखाउँछ। कोलेस्ट्रोलमा LDL ('खराब' — कम राम्रो) र HDL ('राम्रो' — बढी राम्रो) हुन्छ। क्रियाटिनिनले मिर्गौलाको काम देखाउँछ। महत्त्वपूर्ण: दायरा अलिकति नाघ्नु मात्रै रोग होइन — डाक्टरले उमेर, इतिहास र लक्षणसँग मिलाएर पढ्छन्। सबै रिपोर्ट एउटै फाइलमा नयाँपहिलेको क्रममा राख्नुहोस्।",
+      "simple": "रिपोर्टमा तपाईंको मान र सामान्य दायरा हुन्छ। कम हिमोग्लोबिन = रक्तअल्पता। सबै रिपोर्ट डाक्टरलाई देखाउनुहोस्।"
+    },
+    "source": {"name": "WHO – Diagnostics and laboratory technology", "url": "https://www.who.int/health-topics/diagnostics-and-laboratory-technology"}
+  },
+  {
+    "id": "elder-medicine-safety",
+    "modules": ["elder"],
+    "tags": ["medicine safety", "storage", "expiry", "side effects", "औषधि सुरक्षा", "म्याद", "प्रभाव"],
+    "en": {
+      "title": "Medicine safety and storage",
+      "answer": "Keep medicines safe and effective: store them in a cool, dry place away from sunlight (not in a damp bathroom), in their original boxes with the label visible; check the expiry date every few months; use a weekly pill box to avoid missing or double-dosing; bring all your medicine boxes (including Ayurvedic and supplements) to every doctor visit so interactions can be checked. Possible side effects are printed on the leaflet — if you notice new swelling, rash, breathing trouble or unusual weakness, contact your doctor promptly. Never take someone else's medicine or an old prescription for a new symptom.",
+      "simple": "Store medicine in a cool dry place, check expiry dates, use a pill box, and bring every medicine box to your doctor. Never reuse an old prescription or share medicine."
+    },
+    "ne": {
+      "title": "औषधि सुरक्षा र भण्डारण",
+      "answer": "औषधि सुरक्षित राख्नुहोस्: चिसो, सुख्खा, घाम नपर्ने ठाउँमा, मौलिक बक्समा लेबल देखिने गरी राख्नुहोस् (ओसिलो बाथरूममा होइन); केही महिनामा म्याद जाँच्नुहोस्; हप्तावार पिल बक्स प्रयोग गर्नुहोस्; हरेक भेटमा सबै औषधिका बक्स (आयुर्वेदिक र सप्लिमेन्ट सहित) लैजानुहोस्। नयाँ सोज, फोल्नु, सास फेर्न कठिनाइ वा असामान्य कमजोरी देखिए डाक्टरलाई तुरुन्त जानकारी दिनुहोस्। अरूको औषधि वा पुरानो पर्चीमा औषधि कहिल्यै नलिनुहोस्।",
+      "simple": "औषधि सुख्खा चिसो ठाउँमा राख्नुहोस्, म्याद जाँच्नुहोस्, सबै बक्स डाक्टरलाई देखाउनुहोस्। पुरानो पर्चीमा औषधि नलिनुहोस्।"
+    },
+    "source": {"name": "WHO – Medication safety", "url": "https://www.who.int/patientsafety/medication-safety"}
+  },
+  {
+    "id": "elder-appointments",
+    "modules": ["elder"],
+    "tags": ["appointment", "visit", "prepare", "doctor visit", "checkup", "भेटघाट", "तयारी", "डाक्टर भेट"],
+    "en": {
+      "title": "Preparing for your doctor's appointment",
+      "answer": "A little preparation makes visits much more useful: (1) Bring your medicine boxes, previous prescriptions and all reports in one folder. (2) Write down your top 3 questions and any new symptoms with when they started. (3) Note your usual blood pressure/sugar readings if you measure at home. (4) Go with a family member if possible — two people remember more. (5) At the end, repeat back what you understood: which medicines, how long, what to watch for, and when to return. It is always fine to say 'doctor, please explain in simpler words' or 'what happens if I do nothing?'",
+      "simple": "Bring medicines, reports and a written list of 3 questions. Go with family if possible. At the end, say back what you understood and when to return. Ask for simpler words anytime."
+    },
+    "ne": {
+      "title": "डाक्टर भेटको तयारी",
+      "answer": "अलिकति तयारीले भेट धेरै उपयोगी बनाउँछ: (१) औषधिका बक्स, पुरानो पर्ची र सबै रिपोर्ट एउटै फाइलमा लैजानुहोस्। (२) आफ्ना मुख्य ३ प्रश्न र नयाँ लक्षणहरू (कहिलेदेखि) लेख्नुहोस्। (३) घरमा नाप्नुहुने भए रक्तचाप/चिनीका नतिजा नोट गर्नुहोस्। (४) सक्भए परिवारको व्यक्तिसँग जानुहोस्। (५) अन्त्यमा बुझेको कुरा दोहो्याउनुहोस्: कुन औषधि, कति समय, के हेर्ने, कहिले फर्कने। 'डाक्टर, सरल शब्दमा बुझाउनुहोस्' भन्नु सधैं उचित छ।",
+      "simple": "औषधि, रिपोर्ट र ३ प्रश्नको सूची लैजानुहोस्। बुझेको कुरा दोहो्याउनुहोस्। सरल शब्द माग्नुहोस्।"
+    },
+    "source": {"name": "WHO – People-centred health services", "url": "https://www.who.int/health-topics/service-delivery"}
+  },
+  {
+    "id": "elder-falls",
+    "modules": ["elder"],
+    "tags": ["fall", "falling", "home safety", "balance", "लड्नु", "घर सुरक्षा", "सन्तुलन"],
+    "en": {
+      "title": "Preventing falls at home",
+      "answer": "Falls are a common but preventable risk with age. Make the home safer: remove loose rugs and clutter from walking paths, fix loose cables, add bright lighting especially near stairs and the bathroom, install grab bars in the toilet/bath, use non-slip mats, and keep regularly used items at waist height. Wear well-fitting shoes with grip indoors. Review medicines with your doctor — some cause dizziness. Stay active with balance and strength exercises (even standing on one leg while holding a chair helps). If a fall happens, do not rush to stand; check for pain or injury and seek help if there is head injury, pain, or you take blood thinners.",
+      "simple": "Remove loose rugs and clutter, add lights and grab bars, wear grippy shoes, review medicines with your doctor, and do simple balance exercises daily."
+    },
+    "ne": {
+      "title": "घरमा लड्नबाट जोगिने",
+      "answer": "उमेरसँगै लड्नु सामान्य तर रोक्न मिल्ने जोखिम हो। घर सुरक्षित बनाउनुहोस्: बाटोमा पालो नपर्ने गलिचा र सामान हटाउनुहोस्, तार मिलाउनुहोस्, भर्‍याङ र बाथरूम नजिक उज्यालो राख्नुहोस्, शौचालयमा पकड्ने हातडाँडी जडान गर्नुहोस्, नस्ल्ने म्याट राख्नुहोस्, प्रायः प्रयोग हुने सामान कम्मरको उचाइमा राख्नुहोस्। भित्र बसाल्ने जुत्ता राम्रो ग्रिप भएको लगाउनुहोस्। औषधिहरू डाक्टरसँग समीक्षा गर्नुहोस् — केहीले चक्कर ल्याउँछ। सन्तुलन व्यायाम गर्नुहोस्। लडेपछि छिटो नउठ्नुहोस्; टाउकोमा चोट, पीडा वा रगत पातलो गर्ने औषधि लिनुहुने भए सहयोग लिनुहोस्।",
+      "simple": "गलिचा हटाउनुहोस्, उज्यालो राख्नुहोस्, पकड्ने हातडाँडी लगाउनुहोस्, सन्तुलन व्यायाम गर्नुहोस्।"
+    },
+    "source": {"name": "WHO – Falls prevention (ageing and health)", "url": "https://www.who.int/news-room/fact-sheets/detail/ageing-and-health"}
+  },
+  {
+    "id": "elder-nutrition",
+    "modules": ["elder"],
+    "tags": ["nutrition", "food", "eating", "protein", "calcium", "पोषण", "खानपान"],
+    "en": {
+      "title": "Eating well after 60",
+      "answer": "Older bodies need nutrient-rich food in the right amount: keep dal, beans, eggs, fish or meat for protein; milk, curd or calcium-rich greens for bones; plenty of vegetables and seasonal fruit; whole grains like rice, roti, dhindo or corn. Eat smaller meals more often if appetite is low. Drink 6–8 cups of water daily (unless a doctor advised fluid restriction) — thirst weakens with age. Limit excess salt, oily snacks, sweets and alcohol. If food feels hard to chew or you lose weight without trying, tell your doctor — these are treatable problems, and protein-energy needs may be higher with illness.",
+      "simple": "Eat protein (dal, eggs, fish), calcium (milk, greens), vegetables and grains. Drink water regularly. Losing weight or trouble chewing? Tell your doctor."
+    },
+    "ne": {
+      "title": "६० वर्षपछिको सन्तुलित खानपान",
+      "answer": "उमेरिएपछि शरीरलाई पोषणयुक्त खाना उचित मात्रामा चाहिन्छ: प्रोटिनका लागि दाल, सिमी, अण्डा, माछा वा मासु; हड्डीका लागि दूध, दही वा क्याल्सियमयुक्त सागपात; धेरै तरकारी र मौसमी फलफूल; भात, रोटी, ढिँडो वा मकै। भोक कम लाग्छ भने सानो खाना पटकपटक खानुहोस्। दिनमा ६–८ गिलास पानी पिउनुहोस् (डाक्टरले कम गर्न भनेको छैन भने)। अत्यधिक नुन, तेलिलो खाना, मिठाई र मदिरा कम गर्नुहोस्। खाना चपाउन गाह्रो वा बिना खोजी तौल घट्यो भने डाक्टरलाई भन्नुहोस् — यी उपचारयोग्य समस्या हुन्।",
+      "simple": "प्रोटिन, क्याल्सियम, तरकारी र अन्न खानुहोस्, पानी पिउनुहोस्। तौल घट्यो भने डाक्टरलाई भन्नुहोस्।"
+    },
+    "source": {"name": "WHO – Healthy diet", "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"}
+  },
+  {
+    "id": "elder-digital-health",
+    "modules": ["elder"],
+    "tags": ["digital", "online", "telemedicine", "phone", "app", "internet", "डिजिटल", "अनलाइन", "फोन"],
+    "en": {
+      "title": "Using digital health services, step by step",
+      "answer": "Online health services can save travel time. Simple steps: (1) Ask a family member to set up the hospital or clinic app/website once and save the login safely. (2) For a teleconsultation, sit in a quiet, well-lit place, keep your medicine box and questions nearby, and charge your phone. (3) Use speaker mode so a family member can listen with you. (4) Write down the doctor's instructions during the call. (5) After the visit, ask for the summary to be sent as a message or paper. Safety: real hospitals never ask for passwords or one-time codes over phone calls — never share OTPs. It is completely fine to prefer in-person visits.",
+      "simple": "Ask family to set up the app once, sit somewhere bright with your medicines ready, use speaker mode, write instructions down, and never share OTPs or passwords by phone."
+    },
+    "ne": {
+      "title": "डिजिटल स्वास्थ्य सेवा प्रयोग गर्ने तरिका",
+      "answer": "अनलाइन स्वास्थ्य सेवाले यात्रा समय बचाउँछ। सरल चरणहरू: (१) परिवारको सहयोगमा अस्पतालको एप/वेबसाइट एक पटक सेट गरी लगइन सुरक्षित राख्नुहोस्। (२) टेलिकन्सल्टेसनका लागि शान्त, उज्यालो ठाउँमा बस्नुहोस्, औषधि र प्रश्न नजिक राख्नुहोस्। (३) स्पिकर मोडमा राखेर परिवारले पनि सुन्नुहोस्। (४) डाक्टरको निर्देशन लेख्नुहोस्। (५) भेटपछि सारांश सन्देश वा कागजमा माग्नुहोस्। सुरक्षा: असल अस्पतालले फोनमा पासवर्ड वा ओटीपी कहिल्यै माग्दैन — साझा नगर्नुहोस्। प्रत्यक्ष भेट रोज्नु पनि उचित नै हो।",
+      "simple": "परिवारको सहयोगमा एप सेट गर्नुहोस्, उज्यालो ठाउँमा बसेर कुरा गर्नुहोस्, ओटीपी कसैलाई नभन्नुहोस्।"
+    },
+    "source": {"name": "WHO – Digital health", "url": "https://www.who.int/health-topics/digital-health"}
+  },
+  {
+    "id": "cond-records",
+    "modules": ["condition"],
+    "tags": ["records", "organize", "folder", "history", "files", "रेकर्ड", "व्यवस्थित", "इतिहास"],
+    "en": {
+      "title": "Organizing your medical records",
+      "answer": "A simple system saves money, repeat tests and confusion. Keep one folder (paper or phone) with: (1) a medicine list with doses and start dates; (2) diagnoses and major events (surgery, hospital stays) with dates; (3) lab reports newest first; (4) imaging reports (X-ray, ultrasound, CT) and, if possible, the images on a disc/phone; (5) doctor visit notes — write the date, what was decided and the next visit date; (6) allergies and adverse reactions in red at the front. Take photos of every report as backup. This one folder becomes your health story that every new doctor can understand in minutes.",
+      "simple": "Keep one folder: medicine list, diagnoses with dates, newest lab reports first, imaging reports, visit notes, allergies on the front page. Photograph everything as backup."
+    },
+    "ne": {
+      "title": "आफ्नो स्वास्थ्य अभिलेख व्यवस्थित गर्ने",
+      "answer": "सरल प्रणालीले पैसा, दोहोरो जाँच र भ्रम बचाउँछ। एउटै फाइल (कागज वा फोन) मा राख्नुहोस्: (१) औषधिको सूची (खुराक र सुरु मिति); (२) निदान र प्रमुख घटना (अपरेसन, भर्ती) मितिसहित; (३) जाँच रिपोर्ट नयाँपहिलेको क्रममा; (४) एक्सरे/अल्ट्रासाउन्ड रिपोर्ट; (५) डाक्टर भेटको नोट (मिति, निर्णय, अर्को भेट); (६) एलर्जी र प्रतिकूल प्रभाव अगाडि रातो रङमा। हरेक रिपोर्टको फोटो ब्याकअपमा राख्नुहोस्। यो एउटै फाइलले नयाँ डाक्टरलाई केही मिनेटमै तपाईंको इतिहास बुझाउँछ।",
+      "simple": "एउटै फाइल: औषधि सूची, निदान, नयाँ रिपोर्ट, भेट नोट, एलर्जी। सबैको फोटो ब्याकअप राख्नुहोस्।"
+    },
+    "source": {"name": "WHO – Integrated people-centred health services", "url": "https://www.who.int/health-topics/service-delivery"}
+  },
+  {
+    "id": "cond-adherence",
+    "modules": ["condition"],
+    "tags": ["adherence", "compliance", "medication", "forget", "pill", "नियमित", "औषधि छुट्नु"],
+    "en": {
+      "title": "Taking medicines consistently (adherence)",
+      "answer": "Long-term conditions are controlled mainly by taking medicine exactly as prescribed — studies show forgetting doses is the biggest reason treatments fail. Practical tricks: tie doses to daily routines (tea, tooth-brushing, evening news); use a weekly pill box; set a phone alarm; keep a small calendar and tick each dose; ask your pharmacist for a medicine schedule card. If side effects bother you, do not just stop — call your doctor; doses or timings can often be adjusted. If cost is the barrier, ask about generic (same medicine, lower price) options at government hospitals and pharmacies.",
+      "simple": "Take medicine at the same times daily — attach it to a routine, use a pill box and phone alarms. Side effects or cost problems? Call your doctor instead of stopping."
+    },
+    "ne": {
+      "title": "औषधि नियमित रूपमा लिने",
+      "answer": "दीर्घकालीन रोग नियन्त्रणमा औषधि लेखेअनुसार लिनु मुख्य हो — खुराक छुट्नु उपचार असफल हुनुको ठूलो कारण हो। व्यावहारिक उपाय: दैनिक बानीसँग जोड्नुहोस् (चिया, दाँत माझ्ने, साँझको समाचार); हप्तावार पिल बक्स प्रयोग गर्नुहोस्; फोनमा अलार्म राख्नुहोस्; खुराक टिक गर्ने क्यालेन्डर राख्नुहोस्। साइड इफेक्ट भयो भने आफैं नछोड्नुहोस् — डाक्टरलाई फोन गर्नुहोस्; खुराक वा समय परिवर्तन गर्न सकिन्छ। खर्च समस्या भए जेनेरिक (उही औषधि, कम मूल्य) विकल्प सोध्नुहोस्।",
+      "simple": "औषधि एउटै समयमा नियमित लिनुहोस्। समस्या भए डाक्टरलाई भन्नुहोस्, आफैं नछोड्नुहोस्।"
+    },
+    "source": {"name": "WHO – Adherence to long-term therapies", "url": "https://www.who.int/chp/knowledge/publications/adherence_full_report.pdf"}
+  },
+  {
+    "id": "cond-questions-doctor",
+    "modules": ["condition", "elder", "youth"],
+    "tags": ["questions", "ask doctor", "consultation", "prepare", "प्रश्न", "डाक्टरलाई सोध्ने"],
+    "en": {
+      "title": "Good questions to ask your healthcare professional",
+      "answer": "Prepare 3–5 questions before each visit. Useful ones: What is my condition called, in simple words? What is the goal of this medicine, and how will I know it works? What side effects should I watch for, and what do I do if they appear? What lifestyle changes matter most for my condition? Which symptoms mean I should come back sooner or go to the emergency? What do my latest numbers (blood pressure, sugar, lab values) mean? Are there cheaper generic options? Is anything in my plan adjustable if it is hard to follow? Write the answers down — you never have to remember everything at once.",
+      "simple": "Ask: What is my condition in simple words? What does this medicine do? What warning signs matter? Which habits help most? Can we adjust the plan to my daily life?"
+    },
+    "ne": {
+      "title": "स्वास्थ्यकर्मीसँग सोध्नुपर्ने राम्रा प्रश्नहरू",
+      "answer": "हरेक भेटअघि ३–५ प्रश्न तयार गर्नुहोस्। उपयोगी प्रश्न: मेरो रोगलाई सरल शब्दमा के भनिन्छ? यो औषधिको उद्देश्य के हो, कसरी थाहा हुन्छ काम गरिरहेछ? कुन साइड इफेक्टमा ध्यान दिने? मेरो अवस्थामा कुन बानी सबैभन्दा महत्त्वपूर्ण छ? कुन लक्षणमा छिटो फर्कने वा आपत्कालीनमा जाने? मेरो नयाँ नतिजा (रक्तचाप, चिनी, जाँच) को अर्थ के हो? सस्तो जेनेरिक विकल्प छ? कठिन लाग्यो भने योजना समायोजन गर्न सकिन्छ? उत्तर लेख्नुहोस् — सबै एकैपटक सम्झनुपर्दैन।",
+      "simple": "सोध्नुहोस्: मेरो रोग के हो? औषधिले के गर्छ? कुन संकेतमा छिटो भेट्ने? योजना मेरो जीवनमा मिल्छ?"
+    },
+    "source": {"name": "WHO – People-centred health services", "url": "https://www.who.int/health-topics/service-delivery"}
+  },
+  {
+    "id": "cond-careplan",
+    "modules": ["condition"],
+    "tags": ["care plan", "reminder", "follow up", "schedule", "योजना", "रिमाइन्डर", "फलोअप"],
+    "en": {
+      "title": "Care plans and reminders that actually work",
+      "answer": "A care plan is the agreement between you and your healthcare team: medicines, diet and activity advice, what to monitor at home, warning signs, and follow-up dates. Turn it into daily action: put medicine times on your phone alarms; keep monitoring tools (BP machine, glucose strips) together with your medicine box; write 'next visit' dates immediately in a calendar; use the LIFECARE reminder board to track appointments, medicines and follow-ups in one place. Doctor-approved care-plan reminders should mirror exactly what your clinician agreed — LIFECARE never changes doses or schedules; if your plan changes, update the reminder with your doctor's new instructions.",
+      "simple": "A care plan lists medicines, habits, warning signs and visit dates. Put medicine times on phone alarms and all dates in one calendar — LIFECARE reminders only repeat what your doctor agreed."
+    },
+    "ne": {
+      "title": "कार्ययोजना र प्रभावकारी रिमाइन्डर",
+      "answer": "केयर प्लान भनेको तपाईं र स्वास्थ्य टोलीबीचको सहमति हो: औषधि, खानपान र गतिविधि सल्लाह, घरमा नाप्ने कुरा, चेतावनी संकेत र फलोअप मिति। यसलाई दैनिक क्रियामा बदल्नुहोस्: औषधि समय फोन अलार्ममा राख्नुहोस्; नाप्ने उपकरण औषधि बक्ससँगै राख्नुहोस्; 'अर्को भेट' मिति तुरुन्त क्यालेन्डरमा लेख्नुहोस्; LIFECARE रिमाइन्डर बोर्डमा भेटघाट, औषधि र फलोअप एकै ठाउँमा ट्र्याक गर्नुहोस्। डाक्टरले स्वीकृत रिमाइन्डरले उनीहरूको भनाइ नै दोहो्याउँछ — LIFECARE ले कहिल्यै खुराक वा समय परिवर्तन गर्दैन।",
+      "simple": "केयर प्लानमा औषधि, बानी, चेतावनी संकेत र मितिहरू हुन्छन्। सबै एकै क्यालेन्डरमा राख्नुहोस्।"
+    },
+    "source": {"name": "WHO – NCD management (GDPHE)", "url": "https://www.who.int/publications/i/item/9789241548625"}
+  },
+  {
+    "id": "cond-home-monitoring",
+    "modules": ["condition"],
+    "tags": ["monitoring", "home", "bp machine", "glucose", "log", "track", "घरमा नाप्ने", "ट्र्याक"],
+    "en": {
+      "title": "Monitoring blood pressure or sugar at home",
+      "answer": "Home readings tell your doctor how your condition behaves on ordinary days. For blood pressure: sit quietly 5 minutes before measuring, back supported, feet flat, cuff on bare arm at heart level; measure at the same times (morning and evening), two readings 1 minute apart, and record all values. For sugar: wash and dry hands, use strips before their expiry, and note the time relative to meals. Bring the log to every visit. Patterns matter more than one odd number — do not adjust medicine on your own based on a single reading; discuss changes with your doctor.",
+      "simple": "Measure at the same times daily, sit calmly before BP readings, wash hands before sugar tests, and record everything. One odd number is not an emergency — never change doses yourself."
+    },
+    "ne": {
+      "title": "घरमा रक्तचाप वा चिनी नाप्ने तरिका",
+      "answer": "घरको नापले सामान्य दिनमा रोगको अवस्था देखाउँछ। रक्तचापका लागि: नाप्नुअघि ५ मिनट शान्त बस्नुहोस्, ढाड टेकेर, खुट्टा जमिनमा, कफ नाङ्गो हातमा मुटुको उचाइमा; एउटै समयमा (बिहान/साँझ) नाप्नुहोस्, १ मिनट छुटमा दुई पटक, सबै मान लेख्नुहोस्। चिनीका लागि: हात सफा सुकाएर नाप्नुहोस्, म्याद भएका स्ट्रिप प्रयोग नगर्नुहोस्, खानासँगको समय लेख्नुहोस्। लग हरेक भेटमा लैजानुहोस्। एउटा फरक मानले मात्र औषधि नबदल्नुहोस् — परिवर्तन डाक्टरसँग कुरा गर्नुहोस्।",
+      "simple": "एउटै समयमा नाप्नुहोस्, शान्त बसेर नाप्नुहोस्, सबै लेख्नुहोस्। औषधि आफैं नबदल्नुहोस्।"
+    },
+    "source": {"name": "WHO – Hypertension", "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension"}
+  },
+  {
+    "id": "cond-mental",
+    "modules": ["condition"],
+    "tags": ["mental health", "depression", "chronic", "coping", "stress", "मानसिक स्वास्थ्य", "अवसाद"],
+    "en": {
+      "title": "Mental health while living with a chronic condition",
+      "answer": "It is common to feel frustrated, grieving, anxious or low when a condition is long-term — these feelings are understandable responses, not weakness. What helps: learn your condition from trusted sources (knowledge reduces fear); keep small enjoyable routines; stay socially connected; set realistic daily goals; and talk to your care team about mood as openly as about physical symptoms. Depression and anxiety are treatable alongside chronic illness. If low mood lasts over two weeks, sleep or appetite change greatly, or you have thoughts of self-harm, contact your doctor or the Patan mental health line 1166 immediately.",
+      "simple": "Feeling low with a long-term illness is common and treatable. Learn about your condition, keep routines, and tell your doctor about your mood. Line 1166 if distress is heavy."
+    },
+    "ne": {
+      "title": "दीर्घकालीन रोगसँगको मानसिक स्वास्थ्य",
+      "answer": "लामो समयको रोगमा निराश, दुःख, चिन्ता वा उदास महसुस हुनु सामान्य छ — यी कमजोरी होइनन्। सहयोगी: विश्वासिलो स्रोतबाट रोगबारे जान्नुहोस् (ज्ञानले डर घटाउँछ); साना रमाइलो दिनचर्या कायम राख्नुहोस्; मानिससँग जोडिनुहोस्; वास्तविक दैनिक लक्ष्य राख्नुहोस्; शारीरिक लक्षण जस्तै मनको कुरा पनि स्वास्थ्य टोलीसँग खुल्ला गर्नुहोस्। अवसाद र चिन्ता उपचारयोग्य छन्। उदासी दुई हप्ताभन्दा बढी रह्यो, निद्रा/भोकमा ठूलो परिवर्तन भयो, वा आत्मघाती विचार आयो भने डाक्टर वा पाटन मानसिक स्वास्थ्य लाइन ११६६ मा तुरुन्त सम्पर्क गर्नुहोस्।",
+      "simple": "लामो रोगमा उदासी सामान्य र उपचारयोग्य छ। मनको कुरा डाक्टरलाई भन्नुहोस्। लाइन: ११६६।"
+    },
+    "source": {"name": "WHO – Mental health", "url": "https://www.who.int/health-topics/mental-health"}
+  },
+  {
+    "id": "cond-asthma",
+    "modules": ["condition"],
+    "tags": ["asthma", "inhaler", "wheezing", "breathing", "दमा", "इन्हेलर", "सास"],
+    "en": {
+      "title": "Asthma: daily control and inhaler basics (education only)",
+      "answer": "Asthma makes airways sensitive and narrowed, causing wheezing, cough (often at night), chest tightness and breathlessness with triggers like dust, smoke, cold air, pollen, exercise or colds. Two kinds of inhalers exist: 'relievers' (used during symptoms — blue inhalers are common) and 'controllers' (taken daily to prevent attacks — skipping them is the most common cause of attacks). Technique matters: breathe out fully, seal lips on the mouthpiece, press while breathing in slowly, hold breath 10 seconds. Asthma action plans written by your doctor tell you exactly what to do when symptoms worsen. If you cannot speak a full sentence, lips turn blue, or reliever is not helping — this is an emergency.",
+      "simple": "Asthma narrows the breathing tubes. Take your controller inhaler daily even when well; use the reliever during symptoms. Good inhaler technique prevents attacks. Severe breathlessness = emergency."
+    },
+    "ne": {
+      "title": "दमा: दैनिक नियन्त्रण र इन्हेलरको आधारभूत कुरा",
+      "answer": "दमामा सासको नलीहरू साँघुरो हुन्छन्, जसले घुँगी, खोकी (प्रायः रातमा), छाती टाइट हुने र सास फेर्न गाह्रो हुन्छ — धुलो, धुवाँ, चिसो हावा, फूलको पराग, व्यायाम वा रुघाले ट्रिगर हुन्छ। दुई प्रकारका इन्हेलर: 'रिलिभर' (लक्षण आएमा) र 'कन्ट्रोलर' (आक्रमण रोक्न दैनिक — छोड्नु आक्रमणको प्रमुख कारण हो)। तरिका सही हुनुपर्छ: पूर्ण सास छाड्नुहोस्, मुख राम्रोसँग टेकाउनुहोस्, बिस्तारै सास तान्दै थिच्नुहोस्, १० सेकेन्ड रोक्नुहोस्। डाक्टरले दिएको एक्सन प्लान पालना गर्नुहोस्। पूर्ण वाक्य बोल्न नसक्नु, ओठ निलो हुनु, वा रिलिभरले काम नगर्नु — यो आपत्कालीन अवस्था हो।",
+      "simple": "दमामा सासको नली साँघुरो हुन्छ। कन्ट्रोलर इन्हेलर दैनिक लिनुहोस्। सास धेरै कठिन भए तुरुन्त अस्पताल जानुहोस्।"
+    },
+    "source": {"name": "WHO – Asthma", "url": "https://www.who.int/news-room/fact-sheets/detail/asthma"}
+  },
+  {
+    "id": "gen-emergency",
+    "modules": ["youth", "elder", "condition", "general"],
+    "tags": ["emergency", "urgent", "danger", "warning signs", "ambulance", "आपत्कालीन", "खतरा", "एम्बुलेन्स"],
+    "en": {
+      "title": "Warning signs: when to seek emergency care NOW",
+      "answer": "Call an ambulance (102 in Nepal) or go to the nearest emergency department immediately for: chest pain or tightness (especially with sweating, nausea or arm/jaw pain); sudden weakness or numbness of face/arm/leg, trouble speaking or sudden confusion (stroke signs); severe difficulty breathing or blue lips; uncontrolled bleeding; seizure or fainting; sudden severe headache ('worst ever'); severe abdominal pain; major injury, burns or poisoning/overdose; a stiff neck with high fever; or thoughts of harming yourself or others (mental health line 1166). In pregnancy: heavy bleeding, severe headache with vision changes, fits, or reduced baby movement need emergency care. Do not drive yourself if feeling faint or confused.",
+      "simple": "Emergency signs: chest pain, stroke signs, severe breathlessness, heavy bleeding, seizure, poisoning, worst-ever headache, or self-harm thoughts. Call 102 (ambulance) or reach the nearest emergency now."
+    },
+    "ne": {
+      "title": "चेतावनी संकेत: कहिले तुरुन्त आपत्कालीन उपचार लिने",
+      "answer": "नेपालमा एम्बुलेन्स (१०२) कल गर्नुहोस् वा नजिकको आपत्कालीन विभाग तुरुन्त जानुहोस्: छातीमा पीडा/टाइट हुनु (पसिना, वाकवासी वा हात/जबडा दुख्नेसहित); अनुहार/हात/खुट्टा कमजोर वा सुन्न हुनु, बोल्न कठिनाइ वा एक्कासि भ्रम (स्ट्रोक संकेत); गम्भीर सास फेर्न कठिनाइ वा ओठ निलो हुनु; नियन्त्रण नहुने रगतपात; छारो/बेहोस हुनु; एक्कासि अत्यधिक टाउको दुख्नु; गम्भीर पेट दुख्नु; ठूलो चोट, डढेलो वा विषाक्त/ओभरडोज; ज्वरोसँग घाँटी टाइट हुनु; आफू/अरूलाई हान्ने विचार (मानसिक लाइन ११६६)। गर्भावस्थामा: धेरै रगतपात, दृष्टि परिवर्तनसहितको टाउको दुख्नु, छारो वा बच्चा हल्लन घट्नु आपत्कालीन हो। बेहोस जस्तो लाग्यो भने स्वयं गाडी नचलाउनुहोस्।",
+      "simple": "आपत्कालीन संकेत: छातीमा पीडा, स्ट्रोक संकेत, सास कठिनाइ, धेरै रगतपात, छारो, विषाक्तता। १०२ मा कल गर्नुहोस्।"
+    },
+    "source": {"name": "Ministry of Health and Population, Nepal – HEOC", "url": "https://heoc.mohp.gov.np/"}
+  },
+  {
+    "id": "gen-nepal-contacts",
+    "modules": ["youth", "elder", "condition", "general"],
+    "tags": ["helpline", "emergency number", "contacts", "nepal", "ambulance", "police", "हेल्पलाइन", "नम्बर", "नेपाल"],
+    "en": {
+      "title": "Nepal emergency and health helplines",
+      "answer": "Save these free, 24/7 numbers: Ambulance 102 · Nepal Police 100 · Fire 101 · Traffic Police 103 · Health Emergency Operation Centre (Ministry of Health and Population) 1115 for health advice and which hospital is taking patients · Child Helpline 1098 · Women's Helpline 1145 · Patan Hospital mental health line 1166 · Disaster/Bipad helpline 1234 · Tourist Police 1144. When you call: say your location first, then what happened, then how many people need help. These numbers work from any phone with no balance and no area code.",
+      "simple": "Save now: Ambulance 102, Police 100, Fire 101, Health advice 1115, Childline 1098, Women 1145, Mental health 1166. Say your location first when you call."
+    },
+    "ne": {
+      "title": "नेपालका आपत्कालीन र स्वास्थ्य हेल्पलाइनहरू",
+      "answer": "यी निःशुल्क, २४/७ नम्बरहरू सुरक्षित राख्नुहोस्: एम्बुलेन्स १०२ · नेपाल प्रहरी १०० · दमकल १०१ · ट्राफिक १०३ · स्वास्थ्य आपत्कालीन सञ्चालन केन्द्र (स्वास्थ्य मन्त्रालय) १११५ · बाल हेल्पलाइन १०९८ · महिला हेल्पलाइन ११४५ · पाटन अस्पताल मानसिक स्वास्थ्य ११६६ · बिपद् हेल्पलाइन १२३४ · पर्यटक प्रहरी ११४४। कल गर्दा: पहिले आफ्नो स्थान भन्नुहोस्, त्यसपछि के भयो र कति जनालाई सहयोग चाहियो। यी नम्बर कुनै पनि फोनबाट ब्यालेन्स बिना कल हुन्छन्।",
+      "simple": "सुरक्षित राख्नुहोस्: एम्बुलेन्स १०२, प्रहरी १००, दमकल १०१, स्वास्थ्य सल्लाह १११५, बाल १०९८, महिला ११४५, मानसिक ११६६।"
+    },
+    "source": {"name": "Nepal Telecommunications Authority – Emergency services", "url": "https://www.nta.gov.np/"}
+  },
+  {
+    "id": "gen-nutrition",
+    "modules": ["youth", "elder", "condition", "general"],
+    "tags": ["diet", "balanced", "healthy eating", "food", "nutrition", "भोजन", "सन्तुलित", "पोषण"],
+    "en": {
+      "title": "A balanced plate: everyday nutrition basics",
+      "answer": "WHO's simple guidance: make half your plate vegetables and fruits; include a protein source each meal (dal, beans, eggs, fish, meat or soy); choose whole grains (rice, roti, maize, millet, dhindo); use iodised salt but little of it; limit free sugars and sugary drinks; limit processed and oily foods; drink safe water (boil or filter when unsure); and cook oil in moderation. For most adults, 3 meals plus healthy snacks works better than skipping. During illness, small frequent meals and extra fluids help. Nutrition needs change with age, pregnancy and conditions — a local health worker can personalise this.",
+      "simple": "Half your plate: vegetables and fruit. Every meal: protein (dal, eggs, fish). Whole grains, less salt and sugar, safe water. Small frequent meals when sick."
+    },
+    "ne": {
+      "title": "सन्तुलित थाली: दैनिक पोषणका आधार",
+      "answer": "WHO को सरल सल्लाह: थालीको आधा तरकारी र फलफूल; हरेक खानामा प्रोटिन (दाल, सिमी, अण्डा, माछा, मासु); पूर्ण अन्न (भात, रोटी, मकै, कोदो, ढिँडो); आयोडिनयुक्त नुन थोरै; चिनी र मिठो पेय कम; प्रशोधित र तेलिलो खाना कम; सुरक्षित पानी (सन्देह भए उमाल्नुहोस्); तेल मध्यम मात्रामा। बिरामीको बेला सानो खाना पटकपटक र पानी/तरल पदार्थ बढी। पोषण आवश्यकता उमेर, गर्भावस्था र रोगअनुसार फरक हुन्छ — स्थानीय स्वास्थ्यकर्मीले व्यक्तिगत सल्लाह दिन सक्छन्।",
+      "simple": "आधा थाली तरकारी/फलफूल, हरेक खानामा प्रोटिन, कम नुन-चिनी, सुरक्षित पानी।"
+    },
+    "source": {"name": "WHO – Healthy diet", "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"}
+  },
+  {
+    "id": "gen-ors",
+    "modules": ["youth", "elder", "condition", "general"],
+    "tags": ["diarrhoea", "diarrhea", "ors", "vomiting", "dehydration", "पखाला", "ओआरएस", "पानीको कमी", "बान्ता"],
+    "en": {
+      "title": "Diarrhoea and vomiting: home care with ORS",
+      "answer": "Most diarrhoea is caused by infection and gets better in a few days, but dehydration is the real danger — especially for young children and older adults. Give ORS (oral rehydration salts) after every loose stool: dissolve one packet in exactly 1 litre of clean water (never less), and offer small sips often. Continue feeding: for children keep breastfeeding; for others offer soft foods (khichdi, curd, banana, rice). Avoid anti-diarrhoeal medicines unless a doctor says so, and avoid sugary drinks. See a health worker urgently if there is blood in stool, no urine for 8+ hours, sunken eyes, very dry mouth, inability to drink, high fever, or symptoms last more than 2 days. Zinc tablets for 10–14 days help children recover (ask a health worker).",
+      "simple": "Give ORS after every loose stool — 1 packet in exactly 1 litre of clean water. Keep eating soft food. Urgent help if: blood in stool, no urine 8 hours, sunken eyes, or unable to drink."
+    },
+    "ne": {
+      "title": "पखाला र बान्ता: घरमै ओआरएस दिने तरिका",
+      "answer": "पखाला प्रायः संक्रमणबाट हुन्छ र केही दिनमा निको हुन्छ, तर पानीको कमी (डिहाइड्रेसन) मुख्य खतरा हो — विशेषगरी साना बच्चा र वृद्धमा। हरेक पखालापछि ओआरएस दिनुहोस्: एक प्याकेट ठीक १ लिटर सफा पानीमा (कम पानी नदिनुहोस्) घोली सानो घुँटी घुँटी दिनुहोस्। खाना जारी राख्नुहोस्: बच्चालाई आमाको दूध, अरूलाई नरम खाना (खिचडी, दही, केरा, भात)। डाक्टरले भनेबाहेक पखाला रोक्ने औषधि नदिनुहोस्। यी भए स्वास्थ्यकर्मीलाई तुरुन्त भेट्नुहोस्: दिसामा रगत, ८ घण्टाभन्दा बढी पिसाब नजानु, आँखा गड्याउनु, धेरै सुक्खा मुख, पानी नपिउन सक्नु, उच्च ज्वरो, वा २ दिनभन्दा बढी लागिरहनु।",
+      "simple": "हरेक पखालामा ओआरएस: एक प्याकेट १ लिटर पानीमा। रगत आउनु, पिसाब नजानु भए तुरुन्त अस्पताल।"
+    },
+    "source": {"name": "WHO – Diarrhoeal disease", "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"}
+  },
+  {
+    "id": "gen-dengue",
+    "modules": ["youth", "elder", "condition", "general"],
+    "tags": ["dengue", "mosquito", "fever", "platelets", "डेंगु", "लामखुट्टे", "ज्वरो"],
+    "en": {
+      "title": "Dengue: prevention and danger signs (important in Nepal's monsoon)",
+      "answer": "Dengue spreads through the bite of infected Aedes mosquitoes, which breed in clean standing water and bite mainly in daytime. Prevention: empty and scrub water containers weekly (plant saucers, tyres, buckets, drums), cover stored water, use screens or repellent, and wear long sleeves in outbreak areas. Dengue fever brings high fever, severe headache, pain behind the eyes, body aches and sometimes rash. Danger signs after fever falls (usually days 3–7) need urgent care: severe abdominal pain, persistent vomiting, bleeding from gums/nose, blood in vomit or stool, restlessness or extreme weakness. There is no specific cure — care means fluids, rest and monitoring. Never take aspirin or ibuprofen for suspected dengue (they increase bleeding risk); use paracetamol only and follow Nepal MoHP guidance.",
+      "simple": "Dengue comes from daytime mosquitoes breeding in standing water — empty water containers weekly. Danger signs (severe belly pain, vomiting, bleeding, weakness) need urgent care. Avoid aspirin/ibuprofen; paracetamol only."
+    },
+    "ne": {
+      "title": "डेंगु: रोकथाम र खतराका संकेत (नेपालको वर्षायाममा महत्त्वपूर्ण)",
+      "answer": "डेंगु संक्रमित एडिस लामखुट्टेको टोकाइबाट फैलिन्छ, जो सफा जमेको पानीमा प्रजनन गर्छ र दिनमा टोक्छ। रोकथाम: हरेक हप्ता पानीका भाँडाहरू (गमलाको थाला, पाइप, बाल्टी, ढुङ्गा) खाली गरी घोट्नुहोस्, भण्डारित पानी ढाक्नुहोस्, जाली वा रिपेलेन्ट प्रयोग गर्नुहोस्। डेंगु ज्वरोमा उच्च ज्वरो, टाउको दुख्नु, आँखापछाडि पीडा, शरीर दुख्नु र कहिलेकाहीं दाना आउँछ। ज्वरो घटेपछि (सामान्यतया ३–७ दिन) यी खतरा संकेतमा तुरुन्त उपचार चाहिन्छ: गम्भीर पेट दुख्नु, बारम्बार बान्ता, माडा/नाकबाट रगत, बान्ता/दिसामा रगत, बेचैनी वा चरम कमजोरी। विशेष उपचार छैन — तरल पदार्थ, विश्राम र निगरानी। सन्देहमा एस्पिरिन वा इबुप्रोफेन नलिनुहोस् (रगतपात बढाउँछ); प्यारासिटामोल मात्र, MoHP मार्गदर्शन पालना गर्नुहोस्।",
+      "simple": "डेंगु दिनमा टोक्ने लामखुट्टेबाट हुन्छ — पानीका भाँडा साप्ताहिक खाली गर्नुहोस्। पेट धेरै दुख्नु/रगत आउनु भए तुरुन्त उपचार। एस्पिरिन नलिनुहोस्।"
+    },
+    "source": {"name": "WHO – Dengue and severe dengue", "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-severe-dengue"}
+  },
+  {
+    "id": "gen-cold-flu",
+    "modules": ["youth", "elder", "condition", "general"],
+    "tags": ["cold", "flu", "fever", "cough", "covid", "respiratory", "रुघा", "ज्वरो", "खोकी"],
+    "en": {
+      "title": "Cold vs flu, and when a cough needs a doctor",
+      "answer": "A common cold brings sneezing, runny nose, mild sore throat and sometimes a low fever; the flu comes on faster with higher fever, body aches, headache and exhaustion. Most improve in 5–7 days with rest, warm fluids, nutritious food and saline gargles. Antibiotics do NOT work on viral colds/flu — take them only if a doctor finds a bacterial infection. See a doctor if: fever above 3 days or returning after improvement, breathlessness, chest pain, cough lasting more than 2–3 weeks, blood in sputum, or if you are pregnant, elderly, or have a chronic condition (diabetes, heart, lung, kidney) — these groups need earlier evaluation.",
+      "simple": "Colds and flu are mostly viral — rest, warm fluids and food help; antibiotics do not. See a doctor for fever over 3 days, breathlessness, chest pain, or a long cough — sooner if elderly, pregnant or chronically ill."
+    },
+    "ne": {
+      "title": "रुघा र फ्लु, र खोकी कहिले डाक्टरलाई देखाउने",
+      "answer": "सामान्य रुघामा छिँक, नाक बग्ने, हल्का घाँटी दुख्ने र कहिलेकाहीं कम ज्वरो हुन्छ; फ्लु छिटो र तीव्र हुन्छ — उच्च ज्वरो, शरीर दुख्नु, टाउको दुख्नु र थकान। धेरैजसो ५–७ दिनमा विश्राम, न्यानो तरल, पोषणयुक्त खाना र नुन पानीले गार्गल गर्दा निको हुन्छ। एन्टिबायोटिकले भाइरल रुघा/फ्लुमा काम गर्दैन — डाक्टरले ब्याक्टेरिया भेट्यो भने मात्र लिनुहोस्। यी भए डाक्टरलाई भेट्नुहोस्: ३ दिनभन्दा बढी ज्वरो वा निको भएर फेरि आउनु, सास फेर्न कठिनाइ, छातीमा पीडा, २–३ हप्ताभन्दा बढी खोकी, बलगममा रगत, वा गर्भवती/वृद्ध/दीर्घकालीन रोग भएका।",
+      "simple": "रुघा/फ्लु भाइरल हो — विश्राम र न्यानो तरल लिनुहोस्। ३ दिनभन्दा बढी ज्वरो वा सास कठिनाइ भए डाक्टरलाई भेट्नुहोस्।"
+    },
+    "source": {"name": "WHO – Influenza (seasonal)", "url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"}
+  },
+  {
+    "id": "gen-immunization",
+    "modules": ["youth", "elder", "condition", "general"],
+    "tags": ["vaccine", "immunization", "schedule", "booster", "टीका", "खोप", "कार्यक्रम"],
+    "en": {
+      "title": "Why vaccines matter at every age",
+      "answer": "Vaccines are among the safest, most cost-effective health tools: they prevent diseases like measles, rubella, diphtheria, tetanus, whooping cough, polio, hepatitis B, Japanese encephalitis and pneumococcal disease. Nepal's Ministry of Health and Population runs a free national immunization programme for children at birth, 6, 10, 14 weeks and 9–15 months, with boosters in school grades (Td vaccine); pregnant women receive tetanus doses, and older adults should ask about pneumococcal and annual influenza vaccines. Keep an immunization card (or photo of it) and check it at every child/clinic visit. If a dose is missed, the schedule can be safely resumed — ask your local health post.",
+      "simple": "Vaccines safely prevent serious diseases and are free in Nepal's national programme for children, teens and pregnant women. Older adults should ask about flu and pneumonia vaccines. Keep your vaccine card."
+    },
+    "ne": {
+      "title": "हरेक उमेरमा टीकाको महत्त्व",
+      "answer": "टीका सुरक्षित र प्रभावकारी स्वास्थ्य उपकरण हो: दादुरा, रुबेला, डिप्थेरिया, टिटनेस, कुकुर खोकी, पोलियो, हेपाटाइटिस बी, जापानी इन्सेफ्लाइटिस र न्युमोकोकल रोग रोक्छ। नेपाल स्वास्थ्य मन्त्रालयले जन्म, ६, १०, १४ हप्ता र ९–१५ महिनामा बालबालिकालाई निःशुल्क टीकाकरण कार्यक्रम चलाउँछ; स्कुलमा टीडी बूस्टर, गर्भवतीलाई टिटनेस, र वृद्धलाई न्युमोकोकल/वार्षिक फ्लु टीकाको बारेमा सोध्नुहोस्। टीकाकार्ड (वा फोटो) सुरक्षित राख्नुहोस्। खुन छुट्यो भने सुरक्षित रूपमा जारी राख्न सकिन्छ — नजिकको स्वास्थ्य चौकीमा सोध्नुहोस्।",
+      "simple": "टीकाले गम्भीर रोग रोक्छ र नेपालमा बालबालिका र गर्भवतीलाई निःशुल्क छ। टीकाकार्ड सुरक्षित राख्नुहोस्।"
+    },
+    "source": {"name": "WHO – Immunization", "url": "https://www.who.int/health-topics/immunization"}
+  },
+  {
+    "id": "gen-doctor-communication",
+    "modules": ["youth", "elder", "condition", "general"],
+    "tags": ["talk to doctor", "communication", "second opinion", "rights", "डाक्टरसँग कुरा", "दोस्रो मत"],
+    "en": {
+      "title": "Communicating well with healthcare professionals",
+      "answer": "Good care is a conversation, not a one-way instruction. Tips: describe symptoms in order with dates ('cough started 10 days ago'); mention all medicines including herbs and supplements; be honest about alcohol, smoking or missed doses — doctors need facts, not approval; say if you cannot afford a test or medicine so alternatives can be discussed; ask for written instructions; and take notes or record (with permission). If something is unclear or you disagree, it is your right to ask again, to request a simpler explanation, or to seek a second opinion. A good clinician welcomes your questions.",
+      "simple": "Describe symptoms with dates, mention every medicine and habit, ask for written instructions, say if costs are a problem, and ask again whenever anything is unclear. Second opinions are your right."
+    },
+    "ne": {
+      "title": "स्वास्थ्यकर्मीसँग राम्रो सञ्चार",
+      "answer": "राम्रो उपचार संवाद हो, एकतर्फी निर्देशन होइन। सुझाव: लक्षण मितिसहित क्रममा बताउनुहोस् ('खोकी १० दिनदेखि'); जडीबुटी सहित सबै औषधि भन्नुहोस्; धुम्रपान, मदिरा वा छुटेको खुराकबारे इमानदार रहनुहोस्; खर्च नपुग्ने भए भन्नुहोस् ताकि विकल्प कुरा गर्न सकिन्छ; लिखित निर्देशन माग्नुहोस्; नोट लिनुहोस्। कुनै कुरा अस्पष्ट वा असहमत भए फेरि सोध्नु, सरल व्याख्या माग्नु, वा दोस्रो मत लिनु तपाईंको अधिकार हो। राम्रो चिकित्सकले प्रश्नलाई स्वागत गर्छन्।",
+      "simple": "लक्षण मितिसहित भन्नुहोस्, सबै औषधि बताउनुहोस्, लिखित निर्देशन माग्नुहोस्। दोस्रो मत लिनु तपाईंको अधिकार हो।"
+    },
+    "source": {"name": "WHO – People-centred health services", "url": "https://www.who.int/health-topics/service-delivery"}
+  },
+  {
+    "id": "gen-privacy",
+    "modules": ["youth", "condition", "general"],
+    "tags": ["privacy", "data", "confidential", "records", "गोपनीयता", "डाटा", "जानकारी"],
+    "en": {
+      "title": "Protecting your health information",
+      "answer": "Your health information is private and you control who sees it. Practical steps: use strong, unique passwords and never share OTPs; lock your phone; be careful with health photos (avoid sharing report images publicly); at facilities you can ask who will see your file; keep copies of your own records; and share access with family only if you choose — in LIFECARE, caregiver access requires your explicit consent and can be withdrawn any time. Youth questions asked in private mode are not linked to a personal profile. If a service pressures you for information that feels unnecessary, you may ask why it is needed — respectful care includes data respect.",
+      "simple": "Health information is yours: strong passwords, no OTP sharing, phone lock on, and caregiver access only with your consent. You may always ask why information is needed."
+    },
+    "ne": {
+      "title": "आफ्नो स्वास्थ्य जानकारी सुरक्षित राख्ने",
+      "answer": "तपाईंको स्वास्थ्य जानकारी गोप्य हो र कसले हेर्छ भन्ने नियन्त्रण तपाईंसँग छ। व्यावहारिक कदम: बलियो, अद्वितीय पासवर्ड प्रयोग गर्नुहोस्, ओटीपी कसैलाई नभन्नुहोस्; फोनमा लक राख्नुहोस्; स्वास्थ्य फोटो सार्वजनिक नगर्नुहोस्; अस्पतालमा फाइल कसले हेर्छ सोध्न सकिन्छ; आफ्नो रेकर्डको प्रतिलिपि राख्नुहोस्; परिवारसँग साझा तपाईंको सहमतिमा मात्र — LIFECARE मा केयरगिभर पहुँच स्पष्ट सहमति माग्छ र जुनसुकै बेला फिर्ता लिन सकिन्छ। गोप्य मोडमा सोधिएका किशोर प्रश्नहरू व्यक्तिगत प्रोफाइलसँग जोडिँदैनन्।",
+      "simple": "स्वास्थ्य जानकारी तपाईंको हो: बलियो पासवर्ड, ओटीपी नसाझा गर्नुहोस्, केयरगिभर पहुँच तपाईंको सहमतिमा मात्र।"
+    },
+    "source": {"name": "WHO – Health data governance / ethics", "url": "https://www.who.int/health-topics/health-ethics"}
+  }
+]

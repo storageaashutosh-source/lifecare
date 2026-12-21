@@ -13,6 +13,7 @@ import Assistant from './pages/Assistant'
 import Documents from './pages/Documents'
 import Directory from './pages/Directory'
 import Profile from './pages/Profile'
+import ReportAccess from './pages/ReportAccess'
 import { useAuth } from './context/AuthContext'
 
 function Protected({ children }) {
@@ -40,6 +41,7 @@ export default function App() {
           <Route path="/documents" element={<Protected><Documents /></Protected>} />
           <Route path="/directory" element={<Directory />} />
           <Route path="/profile" element={<Protected><Profile /></Protected>} />
+          <Route path="/report-access" element={<ReportAccess />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>

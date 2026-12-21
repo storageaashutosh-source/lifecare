@@ -21,6 +21,9 @@ class Settings:
     LLM_API_KEY = os.getenv("HF_TOKEN") or os.getenv("LIFECARE_LLM_API_KEY", "")
     LLM_BASE_URL = os.getenv("LIFECARE_LLM_BASE_URL", "https://router.huggingface.co/v1")
     LLM_MODEL = os.getenv("LIFECARE_LLM_MODEL", "deepseek-ai/DeepSeek-V4.1-Flash:cheapest")
+    HF_ASR_MODEL = os.getenv("HF_ASR_MODEL", "openai/whisper-large-v3")
+    HF_TTS_MODEL = os.getenv("HF_TTS_MODEL", "hexgrad/Kokoro-82M")
+    HF_TTS_VOICE = os.getenv("HF_TTS_VOICE", "af_heart")
     MAX_UPLOAD_BYTES = 10 * 1024 * 1024
 
     def __init__(self):

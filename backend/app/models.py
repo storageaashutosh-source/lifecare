@@ -21,6 +21,7 @@ class User(Base):
     documents = relationship("Document", back_populates="user", cascade="all, delete-orphan")
     reminders = relationship("Reminder", back_populates="user", cascade="all, delete-orphan")
     messages = relationship("ChatMessage", back_populates="user", cascade="all, delete-orphan")
+    report_access_grants = relationship("ReportAccessGrant", back_populates="user", cascade="all, delete-orphan")
 
 
 class Profile(Base):
@@ -98,3 +99,17 @@ class RewardEvent(Base):
     action_key = Column(String(80), nullable=False)
     points = Column(Integer, nullable=False)
     created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+
+
+class ReportAccessGrant(Base):
+    """Short-lived, single-use bearer grant for a patient-authorized report share."""
+    __tablename__ = "report_access_grants"
+
+    id = Column(Integer, primary_key=True)
+    user_id = Column(Integer, ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
+    token_hash = Column(String(64), unique=True, nullable=False, index=True)
+    expires_at = Column(DateTime, nullable=False, index=True)
+    consumed_at = Column(DateTime, nullable=True)
+    created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+
+    user = relationship("User", back_populates="report_access_grants")

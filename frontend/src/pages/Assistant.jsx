@@ -98,7 +98,7 @@ export default function Assistant() {
       {/* header */}
       <div className="text-center">
         <div className="pill bg-brand-50 text-brand-700 mx-auto">
-          <Sparkles size={13} /> {t('ai.title')}
+          <Sparkles size={13} /> {L('Aashraya · Health Support', 'आश्रय · स्वास्थ्य सहायता')}
         </div>
         <h1 className="mt-4 text-3xl font-extrabold text-slate-900">{t('ai.title')}</h1>
         <p className="mt-2.5 text-slate-500 max-w-xl mx-auto leading-relaxed">{t('ai.subtitle')}</p>
@@ -162,8 +162,8 @@ export default function Assistant() {
               <div className="text-5xl">🩺</div>
               <p className="mt-4 text-slate-500 text-sm max-w-sm mx-auto leading-relaxed">
                 {L(
-                  'Ask any health question. Answers come from verified sources and always include references.',
-                  'कुनै पनि स्वास्थ्य प्रश्न सोध्नुहोस्। उत्तर प्रमाणित स्रोतबाट आउँछ र सधैं स्रोतसहित हुन्छ।'
+                  'I'm Aashraya. Ask me a health question and I'll help explain what reliable sources say.',
+                  'म आश्रय हुँ। स्वास्थ्यबारे प्रश्न सोध्नुहोस्, म भरपर्दा स्रोतका आधारमा बुझाउन मद्दत गर्छु।'
                 )}
               </p>
             </div>
@@ -183,7 +183,7 @@ export default function Assistant() {
                     <div className="rounded-full bg-brand-50 text-brand-700 p-1">
                       <Sparkles size={12} />
                     </div>
-                    <span className="text-xs font-bold text-brand-700">LIFECARE {L('Assistant', 'सहायक')}</span>
+                    <span className="text-xs font-bold text-brand-700">Aashraya {L('Health Companion', 'स्वास्थ्य साथी')}</span>
                     {m.demo_mode && <DemoBadge mode="demo-ai" />}
                   </div>
                 )}
@@ -209,7 +209,7 @@ export default function Assistant() {
           {busy && (
             <div className="flex justify-start">
               <div className="bg-white border border-slate-200 rounded-2xl px-5 py-4 text-sm text-slate-400 shadow-soft">
-                {L('Retrieving from verified sources…', 'प्रमाणित स्रोतबाट खोज्दै…')}
+                {L('Aashraya is thinking…', 'आश्रयले सोच्दैछ…')}
               </div>
             </div>
           )}

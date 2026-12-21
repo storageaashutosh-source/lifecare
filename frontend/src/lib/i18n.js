@@ -3,7 +3,7 @@ export const dict = {
   // nav / common
   'nav.home': { en: 'Home', ne: 'गृहपृष्ठ' },
   'nav.dashboard': { en: 'Dashboard', ne: 'ड्यासबोर्ड' },
-  'nav.assistant': { en: 'AI Assistant', ne: 'एआई सहायक' },
+  'nav.assistant': { en: 'Aashraya', ne: 'आश्रय' },
   'nav.documents': { en: 'Documents', ne: 'कागजात' },
   'nav.directory': { en: 'Directory', ne: 'निर्देशिका' },
   'nav.profile': { en: 'Profile', ne: 'प्रोफाइल' },
@@ -137,7 +137,7 @@ export const dict = {
   'dash.noReminders': { en: 'No reminders yet — add one to get started.', ne: 'अहिले रिमाइन्डर छैन — सुरु गर्न एक थप्नुहोस्।' },
 
   // assistant
-  'ai.title': { en: 'AI Health Information Assistant', ne: 'एआई स्वास्थ्य सूचना सहायक' },
+  'ai.title': { en: 'Aashraya · Health Support', ne: 'आश्रय · स्वास्थ्य सहायता' },
   'ai.subtitle': {
     en: 'Ask health questions and get understandable answers grounded in verified sources.',
     ne: 'स्वास्थ्य प्रश्न सोध्नुहोस् र प्रमाणित स्रोतमा आधारित बुझ्नयोग्य उत्तर पाउनुहोस्।',

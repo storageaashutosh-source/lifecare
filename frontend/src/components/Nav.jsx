@@ -44,10 +44,10 @@ export default function Nav() {
             <Logo className="h-9 w-9" />
             <div className="leading-tight">
               <div className="text-lg font-extrabold tracking-tight text-slate-900">
-                LIFE<span className="text-brand-600">CARE</span>
+                Aashraya
               </div>
               <div className="text-[10px] font-medium text-slate-500 -mt-0.5 hidden sm:block">
-                Bridging the Healthcare Information Gap
+                Inclusive Healthcare Support
               </div>
             </div>
           </Link>

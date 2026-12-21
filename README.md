@@ -1,8 +1,8 @@
-# LIFECARE — Bridging the Healthcare Information Gap
+# Aashraya — Intelligent, Inclusive & Accessible Healthcare Support
 
 **AI-assisted healthcare information & literacy platform for Nepal** — built for hackathon demonstration.
 
-> ⚕️ **Responsible-AI notice:** LIFECARE provides *educational information only*. It never diagnoses,
+> ⚕️ **Responsible-AI notice:** Aashraya provides *educational information only*. It never diagnoses,
 > prescribes or changes treatment, always cites its sources, and routes urgent questions to real
 > professional care with Nepal's verified emergency numbers.
 
@@ -88,7 +88,7 @@ The rewards ledger awards 10 points once per user for each of those six educatio
 ## Supabase project foundation
 
 The Supabase project has the following database foundation applied:
-- Supabase Auth user-to-LIFECARE profile trigger and identity mapping.
+- Supabase Auth user-to-Aashraya profile trigger and identity mapping.
 - RLS-enabled profiles, chat messages, documents, reminders and reward events.
 - Private `lifecare-documents` Storage bucket with per-user UUID path policies.
 - Realtime publication enabled for reminders.

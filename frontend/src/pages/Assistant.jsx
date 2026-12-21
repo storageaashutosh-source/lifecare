@@ -162,7 +162,7 @@ export default function Assistant() {
               <div className="text-5xl">🩺</div>
               <p className="mt-4 text-slate-500 text-sm max-w-sm mx-auto leading-relaxed">
                 {L(
-                  'I'm Aashraya. Ask me a health question and I'll help explain what reliable sources say.',
+                  "I'm Aashraya. Ask me a health question and I'll help explain what reliable sources say.",
                   'म आश्रय हुँ। स्वास्थ्यबारे प्रश्न सोध्नुहोस्, म भरपर्दा स्रोतका आधारमा बुझाउन मद्दत गर्छु।'
                 )}
               </p>

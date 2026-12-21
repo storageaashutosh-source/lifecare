@@ -132,8 +132,8 @@ export default function Landing() {
             eyebrow={L('Three specialized modules', 'तीन विशेष मोड्युल')}
             title={L('Support designed for every stage of life', 'जीवनको हरेक चरणका लागि सहयोग')}
             sub={L(
-              'Generic health apps miss the details. Each LIFECARE module adapts language, content and tools to the people it serves.',
-              'सामान्य स्वास्थ्य एपले विस्तृत कुरा छुटाउँछ। प्रत्येक LIFECARE मोड्युलले भाषा, सामग्री र उपकरण प्रयोगकर्ताअनुसार मिलाउँछ।'
+              'Generic health apps miss the details. Each Aashraya module adapts language, content and tools to the people it serves.',
+              'सामान्य स्वास्थ्य एपले विस्तृत कुरा छुटाउँछ। प्रत्येक Aashraya मोड्युलले भाषा, सामग्री र उपकरण प्रयोगकर्ताअनुसार मिलाउँछ।'
             )}
           />
           <div className="mt-10 grid gap-6 lg:grid-cols-3">
@@ -196,8 +196,8 @@ export default function Landing() {
               eyebrow={L('Responsible AI', 'जिम्मेवार एआई')}
               title={t('land.why')}
               sub={L(
-                'LIFECARE uses Retrieval-Augmented Generation: every answer is retrieved from a verified healthcare knowledge base first, then explained at the right complexity level — with citations.',
-                'LIFECARE ले Retrieval-Augmented Generation प्रयोग गर्छ: हरेक उत्तर पहिले प्रमाणित स्वास्थ्य ज्ञान आधारबाट लिइन्छ, त्यसपछि उचित स्तरमा व्याख्या गरिन्छ — स्रोतसहित।'
+                'Aashraya uses Retrieval-Augmented Generation: every answer is retrieved from a verified healthcare knowledge base first, then explained at the right complexity level — with citations.',
+                'Aashraya ले Retrieval-Augmented Generation प्रयोग गर्छ: हरेक उत्तर पहिले प्रमाणित स्वास्थ्य ज्ञान आधारबाट लिइन्छ, त्यसपछि उचित स्तरमा व्याख्या गरिन्छ — स्रोतसहित।'
               )}
             />
             <div className="mt-8 grid gap-4 sm:grid-cols-2">

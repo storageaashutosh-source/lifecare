@@ -4,7 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from .config import settings
 from .database import Base, engine
-from .routers import assistant, auth, content, dashboard, documents, profile, reminders, rewards
+from .routers import assistant, auth, content, dashboard, documents, profile, reminders, report_access, rewards
 
 Base.metadata.create_all(bind=engine)
 if settings.IS_VERCEL and settings.DEMO_MODE:
@@ -36,6 +36,7 @@ app.include_router(reminders.router)
 app.include_router(content.router)
 app.include_router(dashboard.router)
 app.include_router(rewards.router)
+app.include_router(report_access.router)
 
 
 @app.get("/api/health")

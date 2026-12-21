@@ -1,6 +1,6 @@
 export default function Logo({ className = 'h-9 w-9' }) {
   return (
-    <svg viewBox="0 0 48 48" fill="none" className={className} aria-label="LIFECARE logo">
+    <svg viewBox="0 0 48 48" fill="none" className={className} aria-label="Aashraya logo">
       <defs>
         <linearGradient id="lc-g" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
           <stop stopColor="#0d8483" />

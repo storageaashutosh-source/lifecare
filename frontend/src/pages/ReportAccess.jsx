@@ -20,7 +20,7 @@ export default function ReportAccess() {
     started.current = true
     const token = window.location.hash.slice(1)
     // Remove the bearer token from the visible URL/history before redeeming it.
-    window.history.replaceState(null, '', window.location.pathname)
+    window.history.replaceState(window.history.state, '', window.location.pathname)
     if (!token) {
       setError('No one-time report code was found. Ask the patient to create a new QR code.')
       setLoading(false)

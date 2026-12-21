@@ -41,6 +41,7 @@ export default function Assistant() {
   const recorderRef = useRef(null)
   const streamRef = useRef(null)
   const audioRef = useRef(null)
+  const playerRef = useRef(null)
 
   const L = (en, ne) => (language === 'ne' ? ne : en)
 
@@ -66,6 +67,7 @@ export default function Assistant() {
   useEffect(() => () => {
     recorderRef.current?.state !== 'inactive' && recorderRef.current?.stop()
     streamRef.current?.getTracks().forEach((track) => track.stop())
+    playerRef.current?.pause()
     if (audioRef.current) URL.revokeObjectURL(audioRef.current)
     if ('speechSynthesis' in window) window.speechSynthesis.cancel()
   }, [])
@@ -139,7 +141,7 @@ export default function Assistant() {
 
   const speak = async (message, index) => {
     if (speakingIndex === index) {
-      audioRef.current?.pause()
+      playerRef.current?.pause()
       if ('speechSynthesis' in window) window.speechSynthesis.cancel()
       setSpeakingIndex(null)
       return
@@ -160,6 +162,7 @@ export default function Assistant() {
       const url = URL.createObjectURL(blob)
       audioRef.current = url
       const player = new Audio(url)
+      playerRef.current = player
       player.onended = () => setSpeakingIndex(null)
       player.onerror = () => setSpeakingIndex(null)
       await player.play()

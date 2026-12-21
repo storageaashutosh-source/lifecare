@@ -8,8 +8,8 @@ KB_DIR = APP_DIR / "services" / "kb"
 
 
 class Settings:
-    APP_NAME = "LIFECARE"
-    TAGLINE = "Bridging the Healthcare Information Gap"
+    APP_NAME = "Aashraya"
+    TAGLINE = "Intelligent, Inclusive & Accessible Healthcare Support"
     IS_VERCEL = bool(os.getenv("VERCEL"))
     DEMO_MODE = os.getenv("LIFECARE_DEMO_MODE", "").lower() == "true"
     if IS_VERCEL and DEMO_MODE:

@@ -52,6 +52,26 @@ export const api = {
   updateProfile: (d) => request('/api/profile', { method: 'PUT', body: d }),
   ask: (d) => request('/api/assistant/ask', { method: 'POST', body: d }),
   history: () => request('/api/assistant/history'),
+  voiceTranscribe: (blob, language) => {
+    const form = new FormData()
+    form.append('audio', blob, 'recording.webm')
+    form.append('language', language)
+    return request('/api/voice/transcribe', { method: 'POST', body: form, isForm: true })
+  },
+  voiceSpeak: async (text, language) => {
+    const headers = { 'Content-Type': 'application/json' }
+    const token = getToken()
+    if (token) headers.Authorization = `Bearer ${token}`
+    const res = await fetch('/api/voice/speak', {
+      method: 'POST', headers, body: JSON.stringify({ text, language }),
+    })
+    if (!res.ok) {
+      let message = 'Voice playback is unavailable right now.'
+      try { message = (await res.json())?.detail || message } catch {}
+      throw new Error(message)
+    }
+    return res.blob()
+  },
   documents: () => request('/api/documents'),
   uploadDocument: (file) => {
     const form = new FormData()

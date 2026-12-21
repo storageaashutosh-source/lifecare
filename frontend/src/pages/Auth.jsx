@@ -60,7 +60,7 @@ export default function Auth() {
           <div>
             <div className="flex items-center gap-3">
               <Logo className="h-11 w-11" />
-              <div className="text-2xl font-extrabold">LIFE<span className="text-white/90">CARE</span></div>
+              <div className="text-2xl font-extrabold">Aashraya</div>
             </div>
             <h2 className="mt-10 text-3xl sm:text-4xl font-extrabold leading-tight">
               {L('Health information that meets you where you are.', 'तपाईं जहाँ हुनुहुन्छ त्यहीँ पुग्ने स्वास्थ्य जानकारी।')}

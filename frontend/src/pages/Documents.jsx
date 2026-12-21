@@ -27,6 +27,7 @@ export default function Documents() {
   const [share, setShare] = useState(null)
   const [shareBusy, setShareBusy] = useState(false)
   const [shareError, setShareError] = useState('')
+  const [shareRevokeBusy, setShareRevokeBusy] = useState(false)
   const fileRef = useRef(null)
 
   const refresh = () => {
@@ -77,6 +78,26 @@ export default function Documents() {
       setShareError(e.message)
     } finally {
       setShareBusy(false)
+    }
+  }
+
+  const revokeShareCode = async () => {
+    if (!share?.access_url) {
+      setShare(null)
+      setShareConsent(false)
+      return
+    }
+    const token = new URL(share.access_url).hash.slice(1)
+    setShareRevokeBusy(true)
+    setShareError('')
+    try {
+      await api.revokeReportAccess(token)
+      setShare(null)
+      setShareConsent(false)
+    } catch (e) {
+      setShareError(L('Could not revoke the code. It will still expire automatically in five minutes.', 'कोड रद्द गर्न सकिएन। यो पाँच मिनेटमा स्वतः निष्क्रिय हुनेछ।'))
+    } finally {
+      setShareRevokeBusy(false)
     }
   }
 
@@ -132,7 +153,7 @@ export default function Documents() {
               <div className="font-bold text-slate-900 flex items-center gap-2"><ShieldCheck size={17} className="text-emerald-600" /> {L('Ready to scan', 'स्क्यान गर्न तयार')}</div>
               <p className="mt-1 text-sm text-slate-600">{L('Valid for five minutes and can be redeemed only once. The code is consumed when opened.', 'पाँच मिनेटसम्म मान्य र एकपटक मात्र प्रयोग गर्न मिल्छ। खोल्नेबित्तिकै कोड प्रयोग भएको मानिन्छ।')}</p>
               <p className="mt-2 text-xs text-slate-500">{L('Expires', 'म्याद समाप्त')}: {new Date(share.expires_at).toLocaleTimeString()}</p>
-              <button className="btn-secondary mt-3" onClick={() => { setShare(null); setShareConsent(false) }}>{L('Close QR', 'QR बन्द गर्नुहोस्')}</button>
+              <button className="btn-secondary mt-3" onClick={revokeShareCode} disabled={shareRevokeBusy}>{shareRevokeBusy ? <Loader2 size={15} className="animate-spin" /> : <ShieldCheck size={15} />}{L('Revoke and close QR', 'रद्द गरेर QR बन्द गर्नुहोस्')}</button>
             </div>
           </div>
         )}

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import {
-  BookOpen, FileText, HelpCircle, Languages, Loader2, ScrollText, Trash2, Upload, X,
+  BookOpen, FileText, HelpCircle, Languages, Loader2, QrCode, ScrollText, ShieldCheck, Trash2, Upload, X,
 } from 'lucide-react'
 import { api } from '../lib/api'
 import { useApp } from '../context/AppContext'
@@ -23,6 +23,10 @@ export default function Documents() {
   const [simplified, setSimplified] = useState(null)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
+  const [shareConsent, setShareConsent] = useState(false)
+  const [share, setShare] = useState(null)
+  const [shareBusy, setShareBusy] = useState(false)
+  const [shareError, setShareError] = useState('')
   const fileRef = useRef(null)
 
   const refresh = () => {
@@ -62,6 +66,20 @@ export default function Documents() {
     }
   }
 
+  const createShareCode = async () => {
+    setShareBusy(true)
+    setShareError('')
+    setShare(null)
+    try {
+      const result = await api.createReportAccess()
+      setShare(result)
+    } catch (e) {
+      setShareError(e.message)
+    } finally {
+      setShareBusy(false)
+    }
+  }
+
   const explain = async () => {
     if (!selected) return
     setBusy(true)
@@ -89,6 +107,37 @@ export default function Documents() {
           </span>
         </div>
       </div>
+
+      <Card className="mt-6 p-6 border border-brand-100">
+        <div className="flex items-start gap-3">
+          <div className="rounded-xl bg-brand-50 p-3 text-brand-700"><QrCode size={22} /></div>
+          <div className="flex-1">
+            <h2 className="font-bold text-slate-900">{L('One-time QR health report', 'एकपटक प्रयोग हुने QR स्वास्थ्य रिपोर्ट')}</h2>
+            <p className="mt-1 text-sm leading-relaxed text-slate-600">{L('Let a doctor or health professional scan a secure code to view the records saved in your Aashraya account: uploaded reports, reminders and saved assistant history.', 'डाक्टर वा स्वास्थ्यकर्मीलाई सुरक्षित कोड स्क्यान गरी Aashraya खातामा सुरक्षित रिपोर्ट, रिमाइन्डर र सहायक इतिहास हेर्न दिनुहोस्।')}</p>
+          </div>
+        </div>
+        <label className="mt-4 flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
+          <input type="checkbox" className="mt-1" checked={shareConsent} onChange={(e) => { setShareConsent(e.target.checked); setShare(null) }} />
+          <span>{L('I understand that anyone who scans this QR code can view my complete Aashraya health records. I will show it only to the intended healthcare professional.', 'यो QR स्क्यान गर्ने व्यक्तिले मेरो Aashraya स्वास्थ्य रेकर्ड हेर्न सक्छ भन्ने बुझें। म यो कोड चाहेको स्वास्थ्यकर्मीलाई मात्र देखाउनेछु।')}</span>
+        </label>
+        <button className="btn-primary mt-4" onClick={createShareCode} disabled={!shareConsent || shareBusy}>
+          {shareBusy ? <Loader2 size={16} className="animate-spin" /> : <QrCode size={16} />}
+          {L('Generate one-time QR code', 'एकपटक प्रयोग हुने QR बनाउनुहोस्')}
+        </button>
+        {shareError && <p className="mt-3 text-sm text-red-600">{shareError}</p>}
+        {share && (
+          <div className="mt-5 flex flex-col sm:flex-row items-center gap-5 rounded-2xl border border-slate-200 p-4">
+            <img src={share.qr_data_url} alt="One-time health report QR code" className="h-48 w-48 rounded-lg border border-slate-100 bg-white p-2" />
+            <div className="text-center sm:text-left">
+              <div className="font-bold text-slate-900 flex items-center gap-2"><ShieldCheck size={17} className="text-emerald-600" /> {L('Ready to scan', 'स्क्यान गर्न तयार')}</div>
+              <p className="mt-1 text-sm text-slate-600">{L('Valid for five minutes and can be redeemed only once. The code is consumed when opened.', 'पाँच मिनेटसम्म मान्य र एकपटक मात्र प्रयोग गर्न मिल्छ। खोल्नेबित्तिकै कोड प्रयोग भएको मानिन्छ।')}</p>
+              <p className="mt-2 text-xs text-slate-500">{L('Expires', 'म्याद समाप्त')}: {new Date(share.expires_at).toLocaleTimeString()}</p>
+              <button className="btn-secondary mt-3" onClick={() => { setShare(null); setShareConsent(false) }}>{L('Close QR', 'QR बन्द गर्नुहोस्')}</button>
+            </div>
+          </div>
+        )}
+        <p className="mt-3 text-xs text-slate-500">{L('Only data saved in this Aashraya account is included. It does not retrieve records from hospitals or national health systems. Do not use sample/demo records as real medical history.', 'Aashraya खातामा सुरक्षित डाटा मात्र समावेश हुन्छ। अस्पताल वा राष्ट्रिय स्वास्थ्य प्रणालीबाट रेकर्ड ल्याउँदैन। नमुना डाटालाई वास्तविक स्वास्थ्य इतिहास नमान्नुहोस्।')}</p>
+      </Card>
 
       <div className="mt-8 grid gap-6 lg:grid-cols-5">
         {/* left: upload + list */}

@@ -20,7 +20,7 @@ class Settings:
     TOKEN_TTL_HOURS = 24 * 7
     LLM_API_KEY = os.getenv("HF_TOKEN") or os.getenv("LIFECARE_LLM_API_KEY", "")
     LLM_BASE_URL = os.getenv("LIFECARE_LLM_BASE_URL", "https://router.huggingface.co/v1")
-    LLM_MODEL = os.getenv("LIFECARE_LLM_MODEL", "Qwen/Qwen2.5-7B-Instruct")
+    LLM_MODEL = os.getenv("LIFECARE_LLM_MODEL", "deepseek-ai/DeepSeek-V4.1-Flash:cheapest")
     MAX_UPLOAD_BYTES = 10 * 1024 * 1024
 
     def __init__(self):

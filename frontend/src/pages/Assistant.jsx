@@ -257,7 +257,7 @@ export default function Assistant() {
           <div className="flex flex-wrap gap-2.5">
             <input className="input text-base min-w-0 flex-1" placeholder={t('ai.placeholder')} value={question} onChange={(e) => setQuestion(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && ask()} disabled={!historyLoaded} />
             <button className="btn-primary shrink-0" onClick={() => ask()} disabled={busy || !historyLoaded}><Send size={17} /> {t('common.ask')}</button>
-            <button type="button" className={`btn-secondary shrink-0 ${recording ? 'border-red-300 text-red-700' : ''}`} onClick={recording ? stopRecording : startRecording} disabled={busy || voiceBusy} aria-label={recording ? L('Stop recording', 'रेकर्डिङ रोक्नुहोस्') : L('Start voice recording', 'आवाज रेकर्ड गर्नुहोस्')}>
+            <button type="button" className={`btn-ghost shrink-0 ${recording ? 'text-red-700' : ''}`} onClick={recording ? stopRecording : startRecording} disabled={busy || voiceBusy} aria-label={recording ? L('Stop recording', 'रेकर्डिङ रोक्नुहोस्') : L('Start voice recording', 'आवाज रेकर्ड गर्नुहोस्')}>
               {voiceBusy ? <LoaderCircle size={17} className="animate-spin" /> : recording ? <Square size={16} /> : <Mic size={17} />}
               {recording ? L('Stop', 'रोक्नुहोस्') : L('Speak', 'बोल्नुहोस्')}
             </button>

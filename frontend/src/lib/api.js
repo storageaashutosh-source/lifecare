@@ -63,6 +63,7 @@ export const api = {
   simplified: (id, lang) => request(`/api/documents/${id}/simplified?language=${lang}`),
   deleteDocument: (id) => request(`/api/documents/${id}`, { method: 'DELETE' }),
   createReportAccess: () => request('/api/report-access/create', { method: 'POST', body: { consent: true } }),
+  revokeReportAccess: (token) => request('/api/report-access/revoke', { method: 'POST', body: { token } }),
   redeemReportAccess: (token) => request('/api/report-access/redeem', { method: 'POST', body: { token } }),
   reminders: () => request('/api/reminders'),
   createReminder: (d) => request('/api/reminders', { method: 'POST', body: d }),

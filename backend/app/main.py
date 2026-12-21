@@ -1,4 +1,4 @@
-"""LIFECARE – Bridging the Healthcare Information Gap. FastAPI application entry."""
+"""Aashraya – Intelligent, Inclusive & Accessible Healthcare Support. FastAPI application entry."""
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -12,9 +12,9 @@ if settings.IS_VERCEL and settings.DEMO_MODE:
     seed_demo_accounts()
 
 app = FastAPI(
-    title="LIFECARE API",
+    title="Aashraya API",
     description=(
-        "AI-assisted healthcare information and literacy platform for Nepal. "
+        "Intelligent, inclusive and accessible healthcare support for Nepal. "
         "Educational information only — never diagnoses or prescribes."
     ),
     version="1.0.0",

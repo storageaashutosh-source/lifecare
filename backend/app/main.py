@@ -4,7 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from .config import settings
 from .database import Base, engine
-from .routers import assistant, auth, content, dashboard, documents, profile, reminders, report_access, rewards
+from .routers import assistant, auth, content, dashboard, documents, profile, reminders, report_access, rewards, voice
 
 Base.metadata.create_all(bind=engine)
 if settings.IS_VERCEL and settings.DEMO_MODE:
@@ -31,6 +31,7 @@ app.add_middleware(
 app.include_router(auth.router)
 app.include_router(profile.router)
 app.include_router(assistant.router)
+app.include_router(voice.router)
 app.include_router(documents.router)
 app.include_router(reminders.router)
 app.include_router(content.router)

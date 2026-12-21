@@ -25,9 +25,20 @@ def ask(
             demo_mode=settings.demo_mode,
         )
 
-    composed = compose_answer(data.question, data.language, data.module)
     level, message = assess(data.question)
     lang = "ne" if data.language == "ne" else "en"
+    if level == "urgent":
+        composed = {
+            "answer": (
+                "Please seek emergency medical help now. In Nepal, call 102 for an ambulance or go to the nearest emergency department. Do not wait for an online answer."
+                if lang == "en"
+                else "कृपया अहिले नै आपत्कालीन स्वास्थ्य सहायता लिनुहोस्। नेपालमा एम्बुलेन्सका लागि १०२ मा कल गर्नुहोस् वा नजिकको आपत्कालीन विभागमा जानुहोस्। अनलाइन उत्तर पर्खेर नबस्नुहोस्।"
+            ),
+            "sources": [],
+            "related": [],
+        }
+    else:
+        composed = compose_answer(data.question, data.language, data.module)
 
     # Privacy: youth-mode anonymous questions are NOT stored on the profile.
     if not data.anonymous:

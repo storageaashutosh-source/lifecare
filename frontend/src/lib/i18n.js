@@ -3,7 +3,7 @@ export const dict = {
   // nav / common
   'nav.home': { en: 'Home', ne: 'गृहपृष्ठ' },
   'nav.dashboard': { en: 'Dashboard', ne: 'ड्यासबोर्ड' },
-  'nav.assistant': { en: 'AI Assistant', ne: 'एआई सहायक' },
+  'nav.assistant': { en: 'Aashraya', ne: 'आश्रय' },
   'nav.documents': { en: 'Documents', ne: 'कागजात' },
   'nav.directory': { en: 'Directory', ne: 'निर्देशिका' },
   'nav.profile': { en: 'Profile', ne: 'प्रोफाइल' },
@@ -44,8 +44,8 @@ export const dict = {
   'land.heroTitle1': { en: 'Bridging the', ne: 'स्वास्थ्य सूचना' },
   'land.heroTitle2': { en: 'Healthcare Information Gap', ne: 'खाडललाई जोड्दै' },
   'land.heroSub': {
-    en: 'LIFECARE makes trustworthy health information accessible, understandable and private for adolescents, elderly citizens and people living with chronic conditions — in Nepali and English.',
-    ne: 'LIFECARE ले किशोरहरू, वृद्ध नागरिक र दीर्घकालीन रोगीहरूलाई भरपर्दो स्वास्थ्य जानकारी नेपाली र अंग्रेजीमा सहज, बुझ्नयोग्य र निजी रूपमा उपलब्ध गराउँछ।',
+    en: 'Aashraya makes trustworthy health information accessible, understandable and private for adolescents, elderly citizens and people living with chronic conditions — in Nepali and English.',
+    ne: 'Aashraya ले किशोरहरू, वृद्ध नागरिक र दीर्घकालीन रोगीहरूलाई भरपर्दो स्वास्थ्य जानकारी नेपाली र अंग्रेजीमा सहज, बुझ्नयोग्य र निजी रूपमा उपलब्ध गराउँछ।',
   },
   'land.startJourney': { en: 'Start your journey', ne: 'आफ्नो यात्रा सुरु गर्नुहोस्' },
   'land.exploreModules': { en: 'Explore modules', ne: 'मोड्युलहरू हेर्नुहोस्' },
@@ -69,7 +69,7 @@ export const dict = {
     en: 'Need help organizing records, understanding instructions and maintaining continuity of care.',
     ne: 'अभिलेख व्यवस्थापन, निर्देशन बुझ्न र उपचारको निरन्तरता कायम गर्न सहयोग चाहिन्छ।',
   },
-  'land.why': { en: 'Why LIFECARE works', ne: 'LIFECARE किन प्रभावकारी छ' },
+  'land.why': { en: 'Why Aashraya works', ne: 'Aashraya किन प्रभावकारी छ' },
   'land.verified': { en: 'Verified sources', ne: 'प्रमाणित स्रोत' },
   'land.verifiedDesc': {
     en: 'Answers are retrieved from a curated knowledge base built on WHO, Nepal MoHP and recognized health institutions — with citations.',
@@ -87,8 +87,8 @@ export const dict = {
   },
   'land.care': { en: 'Human care stays central', ne: 'मानवीय हेरचाह केन्द्रमा' },
   'land.careDesc': {
-    en: 'LIFECARE never diagnoses, prescribes or changes treatment — it guides users to the right professional care.',
-    ne: 'LIFECARE ले कहिल्यै निदान, औषधि वा उपचार परिवर्तन गर्दैन — उचित पेशेवर हेरचापतर्फ मार्गदर्शन गर्छ।',
+    en: 'Aashraya never diagnoses, prescribes or changes treatment — it guides users to the right professional care.',
+    ne: 'Aashraya ले कहिल्यै निदान, औषधि वा उपचार परिवर्तन गर्दैन — उचित पेशेवर हेरचापतर्फ मार्गदर्शन गर्छ।',
   },
   'land.cta': { en: 'Ready to make health information equal?', ne: 'स्वास्थ्य सूचना समान बनाउन तयार हुनुहुन्छ?' },
   'land.ctaSub': {
@@ -102,7 +102,7 @@ export const dict = {
   'auth.email': { en: 'Email address', ne: 'इमेल ठेगाना' },
   'auth.password': { en: 'Password', ne: 'पासवर्ड' },
   'auth.fullName': { en: 'Full name', ne: 'पूरा नाम' },
-  'auth.noAccount': { en: 'New to LIFECARE?', ne: 'LIFECARE मा नयाँ हुनुहुन्छ?' },
+  'auth.noAccount': { en: 'New to Aashraya?', ne: 'Aashraya मा नयाँ हुनुहुन्छ?' },
   'auth.haveAccount': { en: 'Already have an account?', ne: 'पहिलेनै खाता छ?' },
   'auth.privacyNote': {
     en: 'Your health questions are private. We never sell data, and demonstrations use clearly-labelled sample data only.',
@@ -115,7 +115,7 @@ export const dict = {
   },
 
   // onboarding
-  'onb.title': { en: 'Let’s personalize LIFECARE for you', ne: 'LIFECARE लाई तपाईंका लागि व्यक्तिगत बनाऔं' },
+  'onb.title': { en: 'Let’s personalize Aashraya for you', ne: 'Aashraya लाई तपाईंका लागि व्यक्तिगत बनाऔं' },
   'onb.step': { en: 'Step', ne: 'चरण' },
   'onb.chooseLanguage': { en: 'Choose your preferred language', ne: 'आफ्नो मनपर्ने भाषा रोज्नुहोस्' },
   'onb.chooseModule': { en: 'What kind of support are you looking for?', ne: 'तपाईंलाई कस्तो सहायता चाहिएको छ?' },
@@ -137,7 +137,7 @@ export const dict = {
   'dash.noReminders': { en: 'No reminders yet — add one to get started.', ne: 'अहिले रिमाइन्डर छैन — सुरु गर्न एक थप्नुहोस्।' },
 
   // assistant
-  'ai.title': { en: 'AI Health Information Assistant', ne: 'एआई स्वास्थ्य सूचना सहायक' },
+  'ai.title': { en: 'Aashraya · Health Support', ne: 'आश्रय · स्वास्थ्य सहायता' },
   'ai.subtitle': {
     en: 'Ask health questions and get understandable answers grounded in verified sources.',
     ne: 'स्वास्थ्य प्रश्न सोध्नुहोस् र प्रमाणित स्रोतमा आधारित बुझ्नयोग्य उत्तर पाउनुहोस्।',

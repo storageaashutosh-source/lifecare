@@ -9,6 +9,7 @@ const DEMO_ACCOUNTS = [
   { email: 'youth@demo.lifecare', label: 'YouthCare demo', accent: 'sky2' },
   { email: 'elder@demo.lifecare', label: 'ElderCare demo', accent: 'brand' },
   { email: 'care@demo.lifecare', label: 'ConditionCare demo', accent: 'violet' },
+  { email: 'general@demo.lifecare', label: 'GeneralCare demo', accent: 'emerald' },
 ]
 
 export default function Auth() {
@@ -35,7 +36,7 @@ export default function Auth() {
         await login(email, password)
         navigate(email.includes('@demo.lifecare') ? '/dashboard' : redirect)
       } else {
-        await signup({ email, password, full_name: fullName, language, module: 'youth' })
+        await signup({ email, password, full_name: fullName, language, module: 'general' })
         navigate('/onboarding')
       }
     } catch (err) {
@@ -59,14 +60,14 @@ export default function Auth() {
           <div>
             <div className="flex items-center gap-3">
               <Logo className="h-11 w-11" />
-              <div className="text-2xl font-extrabold">LIFE<span className="text-white/90">CARE</span></div>
+              <div className="text-2xl font-extrabold">Aashraya</div>
             </div>
             <h2 className="mt-10 text-3xl sm:text-4xl font-extrabold leading-tight">
               {L('Health information that meets you where you are.', 'तपाईं जहाँ हुनुहुन्छ त्यहीँ पुग्ने स्वास्थ्य जानकारी।')}
             </h2>
             <p className="mt-4 text-white/85 leading-relaxed max-w-md">
               {L(
-                'Trusted, understandable and private — for adolescents, elderly citizens and people living with chronic conditions across Nepal.',
+                'Trusted, understandable and private — for everyone across Nepal — from everyday prevention to specialist care.',
                 'भरपर्दो, बुझ्नयोग्य र निजी — नेपालभरका किशोर, वृद्ध नागरिक र दीर्घकालीन रोगीहरूका लागि।'
               )}
             </p>
@@ -163,6 +164,7 @@ export default function Auth() {
             </button>
           </form>
 
+          {(import.meta.env.DEV || import.meta.env.VITE_ENABLE_DEMO_ACCOUNTS === 'true') && (
           <div className="mt-6 rounded-2xl border border-slate-100 bg-slate-50 p-4">
             <div className="text-xs font-bold text-slate-600 uppercase tracking-wide">
               {t('auth.demoAccounts')}
@@ -181,6 +183,8 @@ export default function Auth() {
             </div>
             <p className="mt-2 text-xs text-slate-400">{t('auth.demoHint')}</p>
           </div>
+
+          )}
 
           <div className="mt-6 rounded-xl bg-brand-50 border border-brand-100 px-4 py-3 flex gap-2.5">
             <ShieldCheck size={16} className="text-brand-600 shrink-0 mt-0.5" />

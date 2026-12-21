@@ -126,3 +126,17 @@ class ReminderOut(BaseModel):
 class DirectoryQuery(BaseModel):
     category: Optional[str] = None
     district: Optional[str] = None
+
+
+class ReportAccessCreateIn(BaseModel):
+    consent: bool
+
+
+class ReportAccessCreateOut(BaseModel):
+    qr_data_url: str
+    access_url: str
+    expires_at: datetime
+
+
+class ReportAccessRedeemIn(BaseModel):
+    token: str

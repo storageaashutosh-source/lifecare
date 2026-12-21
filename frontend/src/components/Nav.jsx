@@ -26,6 +26,7 @@ export default function Nav() {
     ? [
         { to: '/dashboard', label: t('nav.dashboard'), icon: LayoutDashboard },
         { to: '/assistant', label: t('nav.assistant'), icon: Sparkles },
+        { to: '/general', label: 'GeneralCare', icon: HeartPulse },
         { to: '/documents', label: t('nav.documents'), icon: FileText },
         { to: '/directory', label: t('nav.directory'), icon: MapPin },
         { to: '/profile', label: t('nav.profile'), icon: User },
@@ -43,10 +44,10 @@ export default function Nav() {
             <Logo className="h-9 w-9" />
             <div className="leading-tight">
               <div className="text-lg font-extrabold tracking-tight text-slate-900">
-                LIFE<span className="text-brand-600">CARE</span>
+                AASHRAYA
               </div>
               <div className="text-[10px] font-medium text-slate-500 -mt-0.5 hidden sm:block">
-                Bridging the Healthcare Information Gap
+                Care Without Barrier
               </div>
             </div>
           </Link>

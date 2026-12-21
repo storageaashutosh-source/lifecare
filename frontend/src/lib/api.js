@@ -52,6 +52,26 @@ export const api = {
   updateProfile: (d) => request('/api/profile', { method: 'PUT', body: d }),
   ask: (d) => request('/api/assistant/ask', { method: 'POST', body: d }),
   history: () => request('/api/assistant/history'),
+  voiceTranscribe: (blob, language) => {
+    const form = new FormData()
+    form.append('audio', blob, 'recording.webm')
+    form.append('language', language)
+    return request('/api/voice/transcribe', { method: 'POST', body: form, isForm: true })
+  },
+  voiceSpeak: async (text, language) => {
+    const headers = { 'Content-Type': 'application/json' }
+    const token = getToken()
+    if (token) headers.Authorization = `Bearer ${token}`
+    const res = await fetch('/api/voice/speak', {
+      method: 'POST', headers, body: JSON.stringify({ text, language }),
+    })
+    if (!res.ok) {
+      let message = 'Voice playback is unavailable right now.'
+      try { message = (await res.json())?.detail || message } catch {}
+      throw new Error(message)
+    }
+    return res.blob()
+  },
   documents: () => request('/api/documents'),
   uploadDocument: (file) => {
     const form = new FormData()
@@ -62,6 +82,9 @@ export const api = {
   samples: () => request('/api/documents/samples'),
   simplified: (id, lang) => request(`/api/documents/${id}/simplified?language=${lang}`),
   deleteDocument: (id) => request(`/api/documents/${id}`, { method: 'DELETE' }),
+  createReportAccess: () => request('/api/report-access/create', { method: 'POST', body: { consent: true } }),
+  revokeReportAccess: (token) => request('/api/report-access/revoke', { method: 'POST', body: { token } }),
+  redeemReportAccess: (token) => request('/api/report-access/redeem', { method: 'POST', body: { token } }),
   reminders: () => request('/api/reminders'),
   createReminder: (d) => request('/api/reminders', { method: 'POST', body: d }),
   toggleReminder: (id) => request(`/api/reminders/${id}/toggle`, { method: 'POST' }),
@@ -72,4 +95,6 @@ export const api = {
   directory: (category = '', district = '') =>
     request(`/api/content/directory?category=${category}&district=${district}`),
   dashboard: () => request('/api/dashboard/summary'),
+  rewards: () => request('/api/rewards'),
+  earnReward: (actionKey) => request(`/api/rewards/${actionKey}`, { method: 'POST' }),
 }

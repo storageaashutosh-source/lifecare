@@ -13,13 +13,13 @@ export default function Footer() {
             <div className="flex items-center gap-2.5">
               <Logo className="h-8 w-8" />
               <div className="font-extrabold text-lg text-slate-900">
-                LIFE<span className="text-brand-600">CARE</span>
+                AASHRAYA
               </div>
             </div>
             <p className="mt-3 text-sm text-slate-500 max-w-md leading-relaxed">
               {language === 'ne'
                 ? 'Aashraya ले स्वास्थ्य सूचना असमानता घटाउन र नेपालका अपर्याप्त सेवा प्राप्त समूहका लागि स्वास्थ्य जानकारी सहज बनाउन काम गर्छ।'
-                : 'Aashraya works to reduce healthcare information inequality and make health information accessible to underserved population groups in Nepal.'}
+                : 'Care Without Barrier — inclusive, accessible healthcare support. Understand · Include · Empower.'}
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
               <span className="pill bg-brand-50 text-brand-700"><HeartPulse size={13} /> WHO · MoHP Nepal · UNICEF</span>
@@ -62,7 +62,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
-          <div>© 2026 Aashraya — {t('land.badge')}</div>
+          <div>© 2026 BLACKM PRESENTS · AASHRAYA — CARE WITHOUT BARRIER</div>
           <div className="flex items-center gap-4">
             <Link to="/directory" className="hover:text-brand-700">{t('nav.directory')}</Link>
             <Link to="/profile" className="hover:text-brand-700">{t('prof.title')}</Link>

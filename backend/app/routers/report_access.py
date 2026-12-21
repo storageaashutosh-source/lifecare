@@ -52,6 +52,33 @@ def create_report_access(
     return schemas.ReportAccessCreateOut(qr_data_url=qr_data_url, access_url=access_url, expires_at=expires_at)
 
 
+@router.post("/revoke")
+def revoke_report_access(
+    data: schemas.ReportAccessRedeemIn,
+    user: models.User = Depends(auth.get_current_user),
+    db: Session = Depends(get_db),
+):
+    """Immediately invalidate an unused share code from the patient's account."""
+    token = data.token.strip()
+    if len(token) < 32 or len(token) > 128:
+        raise HTTPException(status_code=404, detail="Share code not found or already inactive.")
+    token_hash = hashlib.sha256(token.encode("utf-8")).hexdigest()
+    now = datetime.utcnow()
+    result = db.execute(
+        update(models.ReportAccessGrant)
+        .where(
+            models.ReportAccessGrant.user_id == user.id,
+            models.ReportAccessGrant.token_hash == token_hash,
+            models.ReportAccessGrant.consumed_at.is_(None),
+        )
+        .values(consumed_at=now)
+    )
+    db.commit()
+    if result.rowcount != 1:
+        raise HTTPException(status_code=404, detail="Share code not found or already inactive.")
+    return {"revoked": True}
+
+
 @router.post("/redeem")
 def redeem_report_access(
     data: schemas.ReportAccessRedeemIn,

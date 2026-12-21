@@ -18,9 +18,9 @@ class Settings:
         DATABASE_URL = os.getenv("LIFECARE_DATABASE_URL", f"sqlite:///{BASE_DIR / 'lifecare.db'}")
     SECRET_KEY = os.getenv("LIFECARE_SECRET_KEY", "")
     TOKEN_TTL_HOURS = 24 * 7
-    LLM_API_KEY = os.getenv("LIFECARE_LLM_API_KEY", "")
-    LLM_BASE_URL = os.getenv("LIFECARE_LLM_BASE_URL", "https://api.openai.com/v1")
-    LLM_MODEL = os.getenv("LIFECARE_LLM_MODEL", "gpt-4o-mini")
+    LLM_API_KEY = os.getenv("HF_TOKEN") or os.getenv("LIFECARE_LLM_API_KEY", "")
+    LLM_BASE_URL = os.getenv("LIFECARE_LLM_BASE_URL", "https://router.huggingface.co/v1")
+    LLM_MODEL = os.getenv("LIFECARE_LLM_MODEL", "Qwen/Qwen2.5-7B-Instruct")
     MAX_UPLOAD_BYTES = 10 * 1024 * 1024
 
     def __init__(self):
